@@ -35,7 +35,7 @@ Laman web ialah fail `index.html` pada branch `main`. Setiap kali `index.html` d
 
 Workflow **Semakan laman** berjalan setiap Isnin: ia membuka laman yang diterbitkan dan memastikan fail masih lengkap serta tidak memuat skrip dari luar. Jika semakan gagal, GitHub menghantar e-mel kepada pemilik repository.
 
-Release di GitHub digunakan untuk fail muat turun luar talian. Lampirkan fail HTML lengkap pada setiap release; menerbitkan release tidak mengubah laman web.
+Release di GitHub digunakan untuk fail muat turun luar talian. Untuk membuat release baharu: **Actions → Buat release → Run workflow**, kemudian isi nombor versi (contoh `3.0-alfa19`). Workflow ini melampirkan `index.html` sebagai fail muat turun; menerbitkan release tidak mengubah laman web.
 
 ## Mendapatkan kod sumber
 

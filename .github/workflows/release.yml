@@ -1,0 +1,53 @@
+name: Buat release
+
+# Cipta release di GitHub dengan index.html sebagai fail muat turun luar talian.
+# Cara guna: tab Actions -> Buat release -> Run workflow -> isi nombor versi.
+# Menerbitkan release tidak mengubah laman web (laman web mengikut index.html pada main).
+on:
+  workflow_dispatch:
+    inputs:
+      versi:
+        description: "Nombor versi tanpa huruf v (cth. 3.0-alfa18)"
+        required: true
+        type: string
+      prarilis:
+        description: "Tandakan sebagai prerelease (beta)"
+        required: true
+        type: boolean
+        default: true
+      catatan:
+        description: "Catatan release (pilihan)"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil kod
+        uses: actions/checkout@v4
+
+      - name: Cipta release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSI: ${{ inputs.versi }}
+          PRARILIS: ${{ inputs.prarilis }}
+          CATATAN: ${{ inputs.catatan }}
+        run: |
+          set -e
+          case "$VERSI" in
+            ""|*[!0-9A-Za-z._-]*) echo "Nombor versi tidak sah: hanya huruf, nombor, titik, tanda hubung." >&2; exit 1 ;;
+          esac
+          tag="v${VERSI}"
+          fail="Alat.PDF.Luar.Talian.${tag}.html"
+          flag=""
+          if [ "$PRARILIS" = "true" ]; then
+            fail="Alat.PDF.Luar.Talian.${tag}.beta.html"
+            flag="--prerelease"
+          fi
+          cp index.html "$fail"
+          printf '%s\n' "$CATATAN" > nota.md
+          gh release create "$tag" "$fail" --target "$GITHUB_SHA" --title "$tag" --notes-file nota.md --generate-notes $flag
