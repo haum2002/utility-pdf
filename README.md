@@ -51,6 +51,8 @@ Fail `index.html` dalam branch `main` ialah versi yang sama dengan laman web yan
 
 Alat yang melaksanakan pemprosesan setempat mengendalikan fail pada peranti dan tidak menghantarnya ke pelayan sebagai sebahagian daripada proses itu. Perkara ini tidak semestinya terpakai kepada setiap alat atau perkhidmatan luaran. Semak maklumat dalam aplikasi dan jangan masukkan maklumat sulit sehingga anda memahami cara alat berkenaan berfungsi.
 
+Alat ini di bangun sepenuhnya menggunakan **agent** dari cloude. Privasi dan keselamatan maklumat sulit sepenuhnya di tangan anda. Saya tidak akan bertanggung jawab atas semua kerosakkan dan kebocoran maklumat.
+
 ## Nota pembangun
 
 Projek ini masih **beta**. Kandungan serta tingkah laku alat mungkin belum lengkap atau konsisten pada semua peranti dan pelayar.
