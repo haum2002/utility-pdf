@@ -1,0 +1,48 @@
+name: Terbitkan ke GitHub Pages
+
+# Laman web = fail index.html pada branch main.
+# Tolak (push) index.html baharu ke main, atau tekan "Run workflow" di tab Actions.
+on:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil kod
+        uses: actions/checkout@v4
+
+      - name: Sediakan folder laman
+        run: |
+          mkdir site
+          cp index.html site/index.html
+          touch site/.nojekyll
+
+      - name: Tetapkan GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Muat naik laman
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Terbitkan
+        id: deployment
+        uses: actions/deploy-pages@v4

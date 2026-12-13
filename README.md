@@ -1,6 +1,6 @@
 # Utility PDF
 
-**Status: Beta** — ciri, keserasian dan terjemahan masih boleh berubah. Prerelease terkini: **v3.0-alfa17**.
+**Status: Beta** — ciri, keserasian dan terjemahan masih boleh berubah. Prerelease terkini: **v3.0-alfa18**.
 
 Koleksi **54 alat PDF dan utiliti** dalam satu fail HTML, direka untuk digunakan terus melalui pelayar tanpa pemasangan aplikasi.
 
@@ -29,13 +29,13 @@ Ciri dan keserasian bergantung pada pelayar serta peranti. Semak maklumat dalam 
 
 Tidak semua alat atau ciri semestinya berfungsi dalam setiap persekitaran luar talian. Kamera, perkongsian fail, pekerja latar dan pembukaan fail setempat berbeza mengikut sistem operasi serta pelayar. Pratonton dalam aplikasi sembang/e-mel atau aplikasi fail mungkin menyekat skrip; buka fail terus dalam pelayar yang disokong. Penggunaan luar talian atau pemprosesan setempat bukan jaminan keselamatan mutlak.
 
-## Penerbitan release dan GitHub Pages
+## Penerbitan ke GitHub Pages
 
-GitHub Pages menggunakan **GitHub Actions**. Apabila prerelease atau release diterbitkan, workflow `Deploy release HTML to GitHub Pages` memuat turun aset HTML release, menerbitkannya sebagai `index.html`, dan mengemas kini laman utama.
+Laman web ialah fail `index.html` pada branch `main`. Setiap kali `index.html` dikemas kini (commit atau muat naik ke `main`), workflow **Terbitkan ke GitHub Pages** menerbitkannya secara automatik dalam lebih kurang satu minit. Semak status di tab **Actions**; workflow ini juga boleh dijalankan sendiri melalui **Actions → Terbitkan ke GitHub Pages → Run workflow**.
 
-Untuk penerbitan automatik, sertakan **tepat satu** aset HTML dengan nama yang bermula `Alat.PDF.Luar.Talian` dan berakhir `.html` pada setiap release. Semak status deployment di tab **Actions**.
+Workflow **Semakan laman** berjalan setiap Isnin: ia membuka laman yang diterbitkan dan memastikan fail masih lengkap serta tidak memuat skrip dari luar. Jika semakan gagal, GitHub menghantar e-mel kepada pemilik repository.
 
-Penerbitan ke GitHub Pages tidak menulis semula `index.html` dalam branch `main`; ia mengemas kini laman web yang diterbitkan.
+Release di GitHub digunakan untuk fail muat turun luar talian. Lampirkan fail HTML lengkap pada setiap release; menerbitkan release tidak mengubah laman web.
 
 ## Mendapatkan kod sumber
 
@@ -45,7 +45,7 @@ Pilih **Code → Download ZIP**, atau klon repository:
 git clone https://github.com/haum2002/utility-pdf.git
 ```
 
-Fail `index.html` dalam branch sumber mungkin berbeza daripada aset release terkini. Untuk mendapatkan versi release, gunakan fail HTML daripada [halaman Releases](https://github.com/haum2002/utility-pdf/releases).
+Fail `index.html` dalam branch `main` ialah versi yang sama dengan laman web yang diterbitkan. Versi lama boleh didapati daripada [halaman Releases](https://github.com/haum2002/utility-pdf/releases).
 
 ## Privasi
 

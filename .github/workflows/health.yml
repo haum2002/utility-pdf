@@ -1,0 +1,37 @@
+name: Semakan laman
+
+# Setiap Isnin: pastikan laman yang diterbitkan masih boleh dibuka dan fail tidak rosak.
+# Jika gagal, GitHub menghantar e-mel pemberitahuan kepada pemilik repository.
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  semak:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Muat turun laman
+        run: |
+          url="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+          echo "Laman: $url"
+          curl -fsSL --retry 3 --max-time 90 -o laman.html "$url"
+          wc -c laman.html
+
+      - name: Semak kandungan
+        run: |
+          size=$(wc -c < laman.html)
+          if [ "$size" -lt 1000000 ]; then
+            echo "Fail terlalu kecil ($size bait); mungkin bukan aplikasi penuh." >&2
+            exit 1
+          fi
+          grep -q "<title>" laman.html || { echo "Tajuk halaman tiada." >&2; exit 1; }
+          # aplikasi mesti berdiri sendiri: tiada skrip atau gaya dimuat dari luar
+          if grep -Eiq '<script[^>]+src=|<link[^>]+href="https?:' laman.html; then
+            echo "Terdapat skrip/gaya luar dalam laman." >&2
+            exit 1
+          fi
+          echo "Laman sihat."
