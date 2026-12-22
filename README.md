@@ -1,6 +1,6 @@
 # Utility PDF
 
-**Status: Beta** — ciri, keserasian dan terjemahan masih boleh berubah. Prerelease terkini: **v3.0-alfa19**.
+**Status: Beta** — ciri, keserasian dan terjemahan masih boleh berubah. Prerelease terkini: **v3.0-alfa20** (lihat [CHANGELOG.md](CHANGELOG.md)).
 
 Koleksi **54 alat PDF dan utiliti** dalam satu fail HTML, direka untuk digunakan terus melalui pelayar tanpa pemasangan aplikasi.
 

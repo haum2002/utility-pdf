@@ -1311,3 +1311,10 @@ the library.  If this is what you want to do, use the GNU Lesser General
 Public License instead of this License.  But first, please read
 <https://www.gnu.org/licenses/why-not-lgpl.html>.
 ```
+
+## ONNX Runtime Web 1.31.1
+MIT License, Copyright (c) Microsoft Corporation. https://github.com/microsoft/onnxruntime
+
+## U²-Net (u2netp)
+Apache License 2.0, Xuebin Qin et al. https://github.com/xuebinqin/U-2-Net
+ONNX file distributed by https://github.com/danielgatis/rembg
