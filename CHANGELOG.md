@@ -1,5 +1,27 @@
 # Catatan perubahan
 
+## 3.0-alfa20.0.1 (24 Disember 2026)
+
+### Isi borang PDF: ruang kosong dikesan dengan jauh lebih tepat
+- Pengesan ditulis semula (`PdfX.detect.page`): garisan pudar, kotak bulat, petak aksara, petak semak kecil, bulatan pilihan, "( )" dan "[ ]", garisan titik, sel jadual, ruang selepas ":" serta imbasan senget dan berbintik.
+- Huruf label tidak lagi dikira sebagai garisan.
+- Teks isian kini duduk rapat di atas garisan (sebelum ini terapung 6–8 titik) dan mengikut kecondongan imbasan; petak aksara turut mengikut kecondongan.
+- Tanda semak memenuhi petak kecil; petak semak lebih mudah diketik pada telefon.
+
+**Ujian:** 42 fail borang ujian (vektor, Word, HTML dan imbasan senget hingga 1.4° dengan bintik), 3 pusingan berturut-turut: 42/42 lulus, 984/984 ruang dikesan tanpa ruang palsu (3.0-alfa20: 1/42 lulus, 260 ruang dan 3114 palsu). Isi dan simpan PDF diuji pada 20 borang dengan menyemak kedudukan dakwat pada PDF yang disimpan.
+
+**Had:** borang ujian dijana sendiri, jadi borang sebenar mungkin berbeza. Imbasan yang sangat kabur, sangat senget atau bertulisan tangan boleh terlepas. Belum diuji pada telefon sebenar atau Safari.
+
+### Lain-lain
+- Footer dan mesej "alat belum dapat dimulakan" kini menunjukkan versi dan saiz fail yang betul.
+- Aliran keluaran: setiap versi baharu mendapat tag dan release sendiri; release lama tidak ditimpa atau dipindahkan.
+
+| Masalah | Pembaikan | Cari dalam index.html |
+|---|---|---|
+| Ruang tidak dikesan atau palsu | Pengesan ditulis semula | `PdfX.detect`, `wordMask`, `findLines` |
+| Teks terapung, tidak ikut imbasan senget | Garis asas dan sudut kecondongan | `layoutOf`, `b.ang` |
+| Petak semak sukar diketik | Kawasan ketik dibesarkan | `.fz-s.chk::after` |
+
 ## 3.0-alfa20 (22 Disember 2026)
 
 ### Buang latar imej dibina semula

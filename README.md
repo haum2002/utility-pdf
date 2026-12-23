@@ -1,6 +1,6 @@
 # Utility PDF
 
-**Status: Beta** — ciri, keserasian dan terjemahan masih boleh berubah. Prerelease terkini: **v3.0-alfa20** (lihat [CHANGELOG.md](CHANGELOG.md)).
+**Status: Beta** — ciri, keserasian dan terjemahan masih boleh berubah. Prerelease terkini: **v3.0-alfa20.0.1** (lihat [CHANGELOG.md](CHANGELOG.md)).
 
 Koleksi **54 alat PDF dan utiliti** dalam satu fail HTML, direka untuk digunakan terus melalui pelayar tanpa pemasangan aplikasi.
 
@@ -35,7 +35,7 @@ Laman web ialah fail `index.html` pada branch `main`. Setiap kali `index.html` d
 
 Workflow **Semakan laman** berjalan setiap Isnin: ia membuka laman yang diterbitkan dan memastikan fail masih lengkap serta tidak memuat skrip dari luar. Jika semakan gagal, GitHub menghantar e-mel kepada pemilik repository.
 
-Release di GitHub digunakan untuk fail muat turun luar talian. Untuk membuat release baharu: **Actions → Buat release → Run workflow**, kemudian isi nombor versi (contoh `3.0-alfa19`). Workflow ini melampirkan `index.html` sebagai fail muat turun; menerbitkan release tidak mengubah laman web.
+Release di GitHub digunakan untuk fail muat turun luar talian. Workflow **Buat release** berjalan sendiri apabila `APP_VERSION` dalam `index.html` berubah: ia membuat tag dan release baharu dengan catatan versi itu daripada CHANGELOG.md, serta melampirkan `index.html`. Release lama tidak ditimpa.
 
 ## Mendapatkan kod sumber
 

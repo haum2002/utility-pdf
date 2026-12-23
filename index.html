@@ -967,9 +967,9 @@ body .pgs-mv button,body .pgs-mv .pgs-hand{flex:0 1 34px;min-width:30px;padding-
 <symbol id="i-zoom-out" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" /><line x1="21" x2="16.65" y1="21" y2="16.65" /><line x1="8" x2="14" y1="11" y2="11" /></symbol>
 </svg>
 <div class="boot" id="boot" role="alert">
-  <p lang="en"><b>⚠️ The tool could not start.</b> Scripts are blocked in this view (chat/e-mail preview, "Files" app preview) or the file was not downloaded completely (should be about 4.1 MB). Open this file directly in Chrome, Edge, Firefox or Safari.</p>
+  <p lang="en"><b>⚠️ The tool could not start.</b> Scripts are blocked in this view (chat/e-mail preview, "Files" app preview) or the file was not downloaded completely (should be about 15 MB). Open this file directly in Chrome, Edge, Firefox or Safari.</p>
   <b>⚠️ Alat belum dapat dimulakan</b>
-  <p>Skrip dalam halaman ini tidak berjalan. Puncanya biasanya fail dibuka dalam <b>pratonton</b> (aplikasi sembang/e-mel, aplikasi "Fail" iPhone, pratonton muat turun) yang menyekat skrip, atau fail tidak dimuat turun sepenuhnya (saiz sepatutnya kira-kira 4.1 MB).</p>
+  <p>Skrip dalam halaman ini tidak berjalan. Puncanya biasanya fail dibuka dalam <b>pratonton</b> (aplikasi sembang/e-mel, aplikasi "Fail" iPhone, pratonton muat turun) yang menyekat skrip, atau fail tidak dimuat turun sepenuhnya (saiz sepatutnya kira-kira 15 MB).</p>
   <ul>
     <li><b>Komputer:</b> klik dua kali fail ini, atau seret ke tetingkap Chrome / Edge / Firefox / Safari.</li>
     <li><b>Android:</b> Fail / Muat Turun → ketik fail → <i>Buka dengan</i> → Chrome.</li>
@@ -1007,7 +1007,7 @@ body .pgs-mv button,body .pgs-mv .pgs-hand{flex:0 1 34px;min-width:30px;padding-
     <div class="panel"><div class="toolhead"><span class="tbadge c5"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-stethoscope"/></svg></span><h2 data-i18n>Semak peranti</h2><p data-i18n>Setiap baris di bawah menjalankan fungsi sebenar yang dipakai oleh alat dan membandingkan hasilnya dengan jawapan yang diketahui. Tiada fail atau data dihantar ke mana-mana. Jika ada ujian yang gagal, tekan Salin laporan dan hantar kepada pembangun.</p></div><div id="diag-body"></div></div>
   </section>
 </main>
-<footer>v3.0-alfa19 · <span data-i18n>semua pemprosesan berlaku dalam pelayar anda, tiada fail dihantar ke mana-mana</span> · <a href="#diag" data-i18n>Semak peranti</a>
+<footer><span id="ver">v3.0-alfa20.0.1</span> · <span data-i18n>semua pemprosesan berlaku dalam pelayar anda, tiada fail dihantar ke mana-mana</span> · <a href="#diag" data-i18n>Semak peranti</a>
 <details class="credits"><summary data-i18n>Kredit dan lesen</summary>
 <p data-i18n>Aplikasi ini membenamkan komponen sumber terbuka berikut, masing-masing di bawah lesen asalnya. Teks lesen penuh ada dalam fail THIRD-PARTY-NOTICES.md di repositori projek.</p>
 <ul>
@@ -1050,7 +1050,7 @@ body .pgs-mv button,body .pgs-mv .pgs-hand{flex:0 1 34px;min-width:30px;padding-
 </script>
 <script>
 "use strict";
-const APP_VERSION = "3.0-alfa20";
+const APP_VERSION = "3.0-alfa20.0.1";
 const META = [{ "id": "img2pdf", "group": "Tukar ke PDF", "icon": "\u{1F5BC}\uFE0F", "title": "Imej \u2192 PDF", "desc": "JPG, PNG, WebP, GIF dan BMP menjadi satu PDF. Pilih saiz kertas, margin dan susun urutan sendiri.", "libs": ["pdflib"], "kw": "jpg jpeg png webp gif bmp gambar foto image picture" }, { "id": "scan2pdf", "group": "Tukar ke PDF", "icon": "\u{1F4F7}", "title": "Imbas \u2192 PDF", "desc": "Ambil gambar dokumen dengan kamera atau pilih foto, tajamkan (hitam putih/kelabu), lalu jadikan PDF.", "libs": ["pdflib"], "kw": "scan camera kamera imbas dokumen photo" }, { "id": "doc2pdf", "group": "Tukar ke PDF", "icon": "\u{1F4C4}", "title": "Dokumen \u2192 PDF", "desc": "Word, EPUB, HTML, Markdown dan teks menjadi PDF. Pilih banyak fail sekali gus, atau tampal teks/HTML/Markdown terus.", "libs": ["pdflib"], "kw": "word docx excel xlsx csv html markdown md epub universal document convert \u2192 pdf doc microsoft ebook buku web page laman readme teks txt text" }, { "id": "word2pdf", "group": "Tukar ke PDF", "icon": "\u{1F4D8}", "title": "Word \u2192 PDF", "desc": "Tukar fail Word (.docx) kepada PDF dengan teks boleh dipilih.", "libs": ["pdflib", "mammoth"], "kw": "word docx doc microsoft", "alias": "doc2pdf", "arg": { "tab": "files" } }, { "id": "excel2pdf", "group": "Tukar ke PDF", "icon": "\u{1F4D7}", "title": "Excel \u2192 PDF", "desc": "Tukar helaian Excel (.xlsx, .xls) atau CSV kepada PDF jadual.", "libs": ["pdflib", "xlsx"], "kw": "excel xlsx xls csv spreadsheet helaian" }, { "id": "ppt2pdf", "group": "Tukar ke PDF", "icon": "\u{1F4D9}", "title": "PowerPoint \u2192 PDF", "desc": "Tukar slaid PowerPoint (.pptx) kepada PDF. Susun atur slaid dianggar.", "libs": ["pdflib"], "kw": "powerpoint pptx slaid slide presentation" }, { "id": "html2pdf", "group": "Tukar ke PDF", "icon": "\u{1F310}", "title": "HTML \u2192 PDF", "desc": "Tukar fail HTML atau kod HTML yang ditampal kepada PDF.", "libs": ["pdflib"], "kw": "html web page laman", "alias": "doc2pdf", "arg": { "tab": "paste", "kind": "html" } }, { "id": "md2pdf", "group": "Tukar ke PDF", "icon": "\u2B07\uFE0F", "title": "Markdown \u2192 PDF", "desc": "Tukar Markdown (.md) kepada PDF yang kemas: tajuk, senarai, jadual dan kod.", "libs": ["pdflib"], "kw": "markdown md readme", "alias": "doc2pdf", "arg": { "tab": "paste", "kind": "md" } }, { "id": "epub2pdf", "group": "Tukar ke PDF", "icon": "\u{1F4DA}", "title": "EPUB \u2192 PDF", "desc": "Tukar buku elektronik EPUB kepada PDF.", "libs": ["pdflib"], "kw": "epub ebook buku", "alias": "doc2pdf", "arg": { "tab": "files" } }, { "id": "txt2pdf", "group": "Tukar ke PDF", "icon": "\u{1F4DD}", "title": "Teks \u2192 PDF", "desc": "Tampal teks atau pilih fail .txt/.md. Hasil PDF dengan teks boleh dipilih; aksara bukan Latin turut disokong.", "libs": ["pdflib"], "kw": "txt text teks", "alias": "doc2pdf", "arg": { "tab": "paste", "kind": "txt" } }, { "id": "pdf2img", "group": "Tukar daripada PDF", "icon": "\u{1F3DE}\uFE0F", "title": "PDF \u2192 Imej", "desc": "Setiap halaman menjadi PNG atau JPG. Banyak halaman dibungkus dalam satu ZIP.", "libs": ["pdfjs"], "kw": "jpg png image gambar" }, { "id": "pdf2txt", "group": "Tukar daripada PDF", "icon": "\u{1F524}", "title": "Ekstrak teks & kira perkataan", "desc": "Ekstrak teks daripada PDF, Word, Excel, PowerPoint, EPUB dan lain-lain; kira perkataan dan semak ejaan.", "libs": ["pdfjs", "mammoth", "xlsx", "jszip"], "kw": "text extract ekstrak ocr word \u2192 teks docx dokumen document kira perkataan & semak ejaan count spelling" }, { "id": "pdf2docx", "group": "Tukar daripada PDF", "icon": "\u{1F4D8}", "title": "PDF \u2192 Word", "desc": "Tukar PDF kepada dokumen Word (.docx) yang boleh disunting: perenggan, tajuk, senarai dan imej.", "libs": ["pdfjs"], "kw": "word docx" }, { "id": "pdf2xlsx", "group": "Tukar daripada PDF", "icon": "\u{1F4CA}", "title": "PDF \u2192 Excel", "desc": "Kesan jadual dalam PDF dan simpan sebagai Excel (.xlsx) atau CSV.", "libs": ["pdfjs"], "kw": "excel xlsx csv jadual table" }, { "id": "pdf2pptx", "group": "Tukar daripada PDF", "icon": "\u{1F39E}\uFE0F", "title": "PDF \u2192 PowerPoint", "desc": "Setiap halaman menjadi slaid (.pptx) dengan imej latar dan teks yang boleh disunting.", "libs": ["pdfjs"], "kw": "powerpoint pptx slide slaid" }, { "id": "extract-images", "group": "Tukar daripada PDF", "icon": "\u{1F9F2}", "title": "Ekstrak imej daripada PDF", "desc": "Keluarkan semua imej terbenam dalam PDF (kualiti asal) ke dalam satu ZIP.", "libs": ["pdflib", "pdfjs"], "kw": "images extract gambar" }, { "id": "merge", "group": "Susun & ubah suai", "icon": "\u{1F9E9}", "title": "Gabung PDF", "desc": "Cantumkan beberapa PDF menjadi satu. Susun urutan dengan butang \u2191 \u2193.", "libs": ["pdflib"], "kw": "merge combine cantum" }, { "id": "pages", "group": "Susun & ubah suai", "icon": "\u{1F5C2}\uFE0F", "title": "Susun & pisah halaman", "desc": "Putar, buang, ekstrak, susun semula atau pisah halaman PDF. Dengan pratonton, dalam satu alat.", "libs": ["pdflib", "pdfjs"], "kw": "pages halaman organize arrange susun, putar & buang rotate delete pdf remove padam ekstrak extract ambil susun semula reorder reverse terbalik pisah split pecah bahagi" }, { "id": "split", "group": "Susun & ubah suai", "icon": "\u2702\uFE0F", "title": "Pisah PDF", "desc": "Ambil julat halaman, pecah setiap halaman, atau bahagi setiap N halaman.", "libs": ["pdflib"], "kw": "split pecah bahagi", "alias": "pages", "arg": { "tab": "split" } }, { "id": "organize", "group": "Susun & ubah suai", "icon": "\u{1F5C2}\uFE0F", "title": "Susun, putar & buang halaman", "desc": "Lihat pratonton setiap halaman: putar, tandakan untuk buang, atau ubah susunan.", "libs": ["pdflib", "pdfjs"], "kw": "organize arrange rotate delete", "alias": "pages", "arg": { "tab": "reorder" } }, { "id": "rotate", "group": "Susun & ubah suai", "icon": "\u{1F504}", "title": "Putar PDF", "desc": "Putar semua halaman atau halaman tertentu sebanyak 90\xB0, 180\xB0 atau 270\xB0.", "libs": ["pdflib", "pdfjs"], "kw": "rotate putar", "alias": "pages", "arg": { "tab": "rotate" } }, { "id": "remove-pages", "group": "Susun & ubah suai", "icon": "\u{1F5D1}\uFE0F", "title": "Buang halaman", "desc": "Pilih halaman yang tidak diperlukan dan buang daripada PDF.", "libs": ["pdflib", "pdfjs"], "kw": "delete remove padam buang", "alias": "pages", "arg": { "tab": "remove" } }, { "id": "extract-pages", "group": "Susun & ubah suai", "icon": "\u{1F4D1}", "title": "Ekstrak halaman", "desc": "Pilih halaman tertentu dan simpan sebagai PDF baharu.", "libs": ["pdflib", "pdfjs"], "kw": "extract ambil halaman", "alias": "pages", "arg": { "tab": "extract" } }, { "id": "reorder", "group": "Susun & ubah suai", "icon": "\u2195\uFE0F", "title": "Susun semula halaman", "desc": "Tulis urutan baharu (cth. 3,1,2,4-6) atau terbalikkan susunan halaman.", "libs": ["pdflib", "pdfjs"], "kw": "reorder reverse susun semula terbalik", "alias": "pages", "arg": { "tab": "reorder" } }, { "id": "crop", "group": "Susun & ubah suai", "icon": "\u{1F4D0}", "title": "Potong halaman (Crop)", "desc": "Potong halaman dengan kotak seret berpemegang besar, nisbah, margin tepat atau auto-potong rapat ikut kandungan.", "libs": ["pdflib", "pdfjs"], "kw": "crop potong pangkas margin trim kemas kandungan nisbah" }, { "id": "resize", "group": "Susun & ubah suai", "icon": "\u{1F4CF}", "title": "Tukar saiz kertas", "desc": "Tukar halaman kepada A4, Letter dan saiz lain dengan kandungan disesuaikan.", "libs": ["pdflib", "pdfjs"], "kw": "a4 letter size saiz kertas scale" }, { "id": "nup", "group": "Susun & ubah suai", "icon": "\u{1F533}", "title": "Susun berbilang halaman", "desc": "Letak 2, 4, 6 atau 9 halaman pada satu helaian, atau buat buku kecil (booklet).", "libs": ["pdflib", "pdfjs"], "kw": "n-up booklet imposition" }, { "id": "blank", "group": "Susun & ubah suai", "icon": "\u{1F9F9}", "title": "Buang halaman kosong", "desc": "Kesan dan buang halaman kosong secara automatik. Sesuai untuk dokumen imbasan.", "libs": ["pdflib", "pdfjs"], "kw": "blank kosong kosongkan" }, { "id": "pagenum", "group": "Susun & ubah suai", "icon": "#\uFE0F\u20E3", "title": "Nombor halaman", "desc": "Tambah nombor pada setiap halaman, dengan format dan kedudukan pilihan.", "libs": ["pdflib"], "kw": "page number nombor", "alias": "header-footer" }, { "id": "header-footer", "group": "Susun & ubah suai", "icon": "\u{1F516}", "title": "Nombor halaman, pengepala & pengaki", "desc": "Tambah nombor halaman, tajuk, tarikh atau nama fail pada bahagian atas/bawah setiap halaman.", "libs": ["pdflib"], "kw": "header footer pengepala pengaki bates nombor halaman page number" }, { "id": "compress", "group": "Susun & ubah suai", "icon": "\u{1F5DC}\uFE0F", "title": "Mampat PDF", "desc": "Kecilkan saiz fail: gambar di dalam PDF dikecilkan, teks kekal boleh dipilih. Anggaran saiz dipaparkan terus.", "libs": ["pdflib", "pdfjs"], "kw": "compress kecilkan shrink reduce" }, { "id": "repair", "group": "Susun & ubah suai", "icon": "\u{1FA79}", "title": "Baiki PDF", "desc": "Cuba pulihkan PDF yang rosak atau tidak boleh dibuka dengan membina semula strukturnya.", "libs": ["pdflib", "pdfjs"], "kw": "repair rosak corrupt fix" }, { "id": "flatten", "group": "Susun & ubah suai", "icon": "\u{1F9CA}", "title": "Ratakan PDF", "desc": "Jadikan borang dan anotasi sebahagian tetap daripada halaman, atau ratakan seluruh PDF kepada imej.", "libs": ["pdflib", "pdfjs"], "kw": "flatten ratakan form borang annotation" }, { "id": "wm-add", "group": "Watermark & suntingan", "icon": "\u{1F4A7}", "title": "Tambah watermark", "desc": "Teks atau imej pada setiap halaman: tengah atau berulang (jubin), dengan lutsinar, sudut dan warna pilihan.", "libs": ["pdflib", "pdfjs"], "kw": "watermark cap air advance biasa" }, { "id": "wm-remove", "group": "Watermark & suntingan", "icon": "\u{1F9FD}", "title": "Buang watermark & tutup kawasan", "desc": "Imbas & buang watermark sebenar secara automatik, atau lukis kotak untuk menutup kawasan (cth. logo atau teks degil).", "libs": ["pdflib", "pdfjs"], "kw": "watermark remove buang tutup kawasan cover box kotak" }, { "id": "cover", "group": "Watermark & suntingan", "icon": "\u2B1C", "title": "Tutup kawasan", "desc": "Lukis kotak pada halaman untuk menutup watermark/teks. Berguna untuk PDF imbasan atau watermark degil.", "libs": ["pdflib", "pdfjs"], "kw": "cover tutup box kotak", "alias": "wm-remove", "arg": { "tab": "cover" } }, { "id": "annotate", "group": "Watermark & suntingan", "icon": "\u270F\uFE0F", "title": "Tambah teks & lakaran", "desc": "Letak teks, kotak, anak panah, penyerlah dan lukisan bebas pada halaman PDF.", "libs": ["pdflib", "pdfjs"], "kw": "edit annotate text highlight draw sunting" }, { "id": "sign", "group": "Watermark & suntingan", "icon": "\u270D\uFE0F", "title": "Tandatangan PDF", "desc": "Lukis, taip atau muat naik tandatangan, kemudian letakkannya pada halaman.", "libs": ["pdflib", "pdfjs"], "kw": "sign signature esign tandatangan" }, { "id": "redact", "group": "Watermark & suntingan", "icon": "\u2B1B", "title": "Hitamkan (redaksi)", "desc": "Hitamkan maklumat sulit secara kekal. Kandungan di bawahnya dibuang, bukan sekadar ditutup.", "libs": ["pdflib", "pdfjs"], "kw": "redact hitam sulit blackout" }, { "id": "fill-form", "group": "Watermark & suntingan", "icon": "\u{1F4CB}", "title": "Isi borang PDF", "desc": "Isi medan borang (teks, kotak semak, pilihan) dan ratakan jika perlu.", "libs": ["pdflib", "pdfjs"], "kw": "form fill borang acroform" }, { "id": "protect", "group": "Keselamatan & privasi", "icon": "\u{1F512}", "title": "Kunci PDF (kata laluan)", "desc": "Sulitkan PDF dengan kata laluan sebenar (AES) dan hadkan cetak, salin atau sunting.", "libs": ["pdflib"], "kw": "encrypt lock password kunci kata laluan" }, { "id": "unlock", "group": "Keselamatan & privasi", "icon": "\u{1F513}", "title": "Buka kunci PDF", "desc": "Buang kata laluan daripada PDF (anda perlu tahu kata laluannya) atau buang sekatan cetak/salin.", "libs": ["pdflib", "pdfjs"], "kw": "decrypt unlock password buka kunci" }, { "id": "burn", "group": "Keselamatan & privasi", "icon": "\u{1F525}", "title": "Cap Kekal Dibakar", "desc": "Bakar watermark ke dalam piksel dokumen penting atau peribadi. Hanya boleh dipadam dengan kunci khas anda.", "libs": ["pdflib", "pdfjs"], "kw": "burn permanent watermark kekal bakar dokumen peribadi ic pasport" }, { "id": "unburn", "group": "Keselamatan & privasi", "icon": "\u{1F5DD}\uFE0F", "title": "Pulihkan Cap Kekal", "desc": 'Pulihkan dokumen asal daripada PDF "Cap Kekal Dibakar" menggunakan kunci khas anda.', "libs": ["pdflib", "pdfjs"], "kw": "restore unburn pulih kunci" }, { "id": "meta", "group": "Keselamatan & privasi", "icon": "\u{1F3F7}\uFE0F", "title": "Metadata & EXIF", "desc": "Lihat, sunting atau buang metadata tersembunyi: PDF (tajuk, pengarang) dan foto (lokasi GPS, kamera, tarikh).", "libs": ["pdflib"], "kw": "metadata privacy privasi author pengarang buang exif imej gps photo foto" }, { "id": "exif", "group": "Keselamatan & privasi", "icon": "\u{1F4CD}", "title": "Buang EXIF imej", "desc": "Buang lokasi GPS, model kamera dan metadata lain daripada foto tanpa mengubah kualiti.", "libs": [], "kw": "exif gps metadata photo foto privasi", "alias": "meta", "arg": { "tab": "exif" } }, { "id": "hash", "group": "Keselamatan & privasi", "icon": "\u{1F9EC}", "title": "Hash fail", "desc": "Kira SHA-256, SHA-1, SHA-512 dan MD5 untuk menyemak keaslian fail.", "libs": [], "kw": "hash sha256 sha md5 checksum" }, { "id": "password-gen", "group": "Keselamatan & privasi", "icon": "\u{1F511}", "title": "Penjana kata laluan", "desc": "Jana kata laluan atau frasa laluan yang kuat dan rawak di peranti anda.", "libs": [], "kw": "password generator kata laluan jana semak kekuatan strength" }, { "id": "password-check", "group": "Keselamatan & privasi", "icon": "\u{1F6E1}\uFE0F", "title": "Semak kekuatan kata laluan", "desc": "Nilai kekuatan kata laluan dan anggar masa untuk meneka - tidak dihantar ke mana-mana.", "libs": [], "kw": "password strength kekuatan", "alias": "password-gen", "arg": { "tab": "check" } }, { "id": "img-compress", "group": "Alat imej", "icon": "\u{1F5DC}\uFE0F", "title": "Mampat imej", "desc": "Kecilkan saiz foto (JPG/WebP/PNG) dengan kawalan kualiti dan anggaran saiz terus.", "libs": [], "kw": "compress image kecilkan foto" }, { "id": "img-convert", "group": "Alat imej", "icon": "\u{1F501}", "title": "Tukar format & ikon imej", "desc": "Tukar antara JPG, PNG, WebP, BMP dan ICO, atau jana set ikon (favicon .ico, PNG pelbagai saiz, SVG) daripada satu imej.", "libs": [], "kw": "convert format jpg png webp bmp imej tukar ikon icon ico favicon svg manifest apple-touch" }, { "id": "img-resize", "group": "Alat imej", "icon": "\u{1F4CF}", "title": "Saiz semula imej", "desc": "Ubah lebar dan ketinggian imej dengan nisbah dikekalkan atau saiz tepat.", "libs": [], "kw": "resize saiz scale" }, { "id": "img-crop", "group": "Alat imej", "icon": "\u2702\uFE0F", "title": "Potong imej (Crop)", "desc": "Potong imej dengan kotak seret berpemegang besar, nisbah tetap (1:1, 4:3, 16:9\u2026) atau auto-potong tepi kosong.", "libs": [], "kw": "crop potong pangkas imej gambar foto nisbah" }, { "id": "img-rotate", "group": "Alat imej", "icon": "\u{1F503}", "title": "Putar & flip imej", "desc": "Putar 90\xB0/180\xB0/sudut bebas, flip mendatar atau menegak.", "libs": [], "kw": "rotate flip mirror putar" }, { "id": "img-bg", "group": "Alat imej", "icon": "\u{1FA9F}", "title": "Buang latar imej", "desc": "Buang latar gambar orang, objek, tandatangan dan cop, kemudian tampal pada sijil. Hasil PNG.", "libs": [], "kw": "background remove transparent latar lutsinar" }, { "id": "img-wm", "group": "Alat imej", "icon": "\u{1F4A7}", "title": "Watermark imej", "desc": "Letak teks atau logo pada imej: 9 kedudukan, jubin, lutsinar dan sudut pilihan.", "libs": [], "kw": "watermark image imej tambah teks pada text caption meme" }, { "id": "img-blur", "group": "Alat imej", "icon": "\u{1F32B}\uFE0F", "title": "Kabur / redaksi imej", "desc": "Kaburkan, piksel-kan atau hitamkan kawasan untuk melindungi maklumat sensitif.", "libs": [], "kw": "blur pixelate redact kabur" }, { "id": "img-text", "group": "Alat imej", "icon": "\u{1F524}", "title": "Tambah teks pada imej", "desc": "Tulis teks pada imej: fon, saiz, warna, garis tepi dan kedudukan.", "libs": [], "kw": "text caption meme teks", "alias": "img-wm" }, { "id": "img-enhance", "group": "Alat imej", "icon": "\u2728", "title": "Tingkatkan imej", "desc": "Laraskan kecerahan, kontras, ketepuan, ketajaman dan paras automatik.", "libs": [], "kw": "enhance brightness contrast sharpen tajam" }, { "id": "img-collage", "group": "Alat imej", "icon": "\u{1F9E9}", "title": "Kolaj imej", "desc": "Susun beberapa imej dalam grid pada satu kanvas.", "libs": [], "kw": "collage grid kolaj" }, { "id": "img-icon", "group": "Alat imej", "icon": "\u{1F3AF}", "title": "Imej \u2192 ikon / SVG", "desc": "Jana ikon pelbagai saiz (PNG, ICO) atau bungkus imej dalam fail SVG.", "libs": [], "kw": "icon ico svg favicon ikon", "alias": "img-convert", "arg": { "tab": "icon" } }, { "id": "word2txt", "group": "Dokumen & fail", "icon": "\u{1F520}", "title": "Word \u2192 Teks", "desc": "Ekstrak teks biasa daripada fail Word (.docx).", "libs": ["mammoth"], "kw": "word text docx teks", "alias": "pdf2txt", "arg": { "tab": "doc" } }, { "id": "doc-extract", "group": "Dokumen & fail", "icon": "\u{1F4C3}", "title": "Ekstrak teks dokumen", "desc": "Ekstrak teks daripada Word, Excel, PowerPoint, EPUB, HTML, Markdown dan CSV.", "libs": ["mammoth", "xlsx"], "kw": "extract text document dokumen teks", "alias": "pdf2txt", "arg": { "tab": "doc" } }, { "id": "wordcount", "group": "Dokumen & fail", "icon": "\u{1F522}", "title": "Kira perkataan & semak ejaan", "desc": "Kira perkataan, aksara, ayat dan masa membaca. Semakan ejaan guna penyemak terbina dalam pelayar.", "libs": [], "kw": "word count spelling ejaan kira perkataan", "alias": "pdf2txt", "arg": { "tab": "doc" } }, { "id": "xlsx2csv", "group": "Dokumen & fail", "icon": "\u{1F4D1}", "title": "Excel \u21C4 CSV", "desc": "Tukar setiap lembaran Excel kepada CSV yang bersih (UTF-8), atau tukar CSV/TSV kepada fail Excel sebenar.", "libs": ["xlsx", "jszip"], "kw": "excel csv xlsx \u2192 tsv" }, { "id": "csv2xlsx", "group": "Dokumen & fail", "icon": "\u{1F4CA}", "title": "CSV \u2192 Excel", "desc": "Tukar CSV/TSV kepada fail Excel (.xlsx) sebenar dengan lajur diselaraskan.", "libs": ["xlsx"], "kw": "csv excel xlsx tsv", "alias": "xlsx2csv", "arg": { "tab": "csv" } }, { "id": "word-merge", "group": "Dokumen & fail", "icon": "\u2795", "title": "Gabung & pisah Word", "desc": "Gabungkan beberapa dokumen Word (.docx) menjadi satu, atau pisahkan satu dokumen mengikut tajuk, pemisah halaman, bahagian atau bilangan perenggan. Gaya, senarai, imej, pengepala dan nota kaki dikekalkan.", "libs": ["jszip"], "kw": "merge split word docx gabung pisah dokumen tajuk heading" }, { "id": "word-split", "group": "Dokumen & fail", "icon": "\u2797", "title": "Pisah Word", "desc": "Pisahkan dokumen Word mengikut tajuk, pemisah halaman atau bilangan perenggan.", "libs": ["jszip"], "kw": "split word docx pisah", "alias": "word-merge", "arg": { "tab": "split" } }, { "id": "zip", "group": "Dokumen & fail", "icon": "\u{1F5C3}\uFE0F", "title": "ZIP: mampat & buka arkib", "desc": "Bungkus fail atau folder ke dalam ZIP (tahap mampatan pilihan), atau buka ZIP: senarai, cari, pratonton, simpan satu atau terpilih.", "libs": ["jszip"], "kw": "zip archive arkib unzip - buka extract mampat compress folder" }, { "id": "unzip", "group": "Dokumen & fail", "icon": "\u{1F4C2}", "title": "UnZIP - buka arkib", "desc": "Senaraikan kandungan ZIP dan ekstrak fail terpilih atau semuanya.", "libs": ["jszip"], "kw": "unzip extract arkib", "alias": "zip", "arg": { "tab": "unzip" } }, { "id": "audio", "group": "Dokumen & fail", "icon": "\u{1F3B5}", "title": "Tukar audio (WAV/MP3)", "desc": "Tukar audio (MP3, WAV, OGG, FLAC, M4A, Opus, atau audio daripada video) kepada MP3 atau WAV: potong dengan gelombang, kadar sampel, mono/stereo, kelantangan dan fade.", "libs": ["lamejs"], "kw": "audio mp3 wav convert potong trim fade normalkan flac ogg m4a aac suara muzik lagu" }, { "id": "json", "group": "Utiliti", "icon": "\u{1F9FE}", "title": "Penformat JSON", "desc": "Format, sahkan, ringkaskan dan semak JSON dengan pelaporan ralat yang jelas.", "libs": [], "kw": "json format validate" }, { "id": "base64", "group": "Utiliti", "icon": "\u{1F510}", "title": "Base64", "desc": "Encode atau decode teks dan fail ke/dari Base64.", "libs": [], "kw": "base64 encode decode" }, { "id": "color", "group": "Utiliti", "icon": "\u{1F3A8}", "title": "Penukar warna", "desc": "Tukar warna antara HEX, RGB, HSL dengan pemilih warna dan semakan kontras.", "libs": [], "kw": "color colour warna hex rgb hsl" }, { "id": "qr-gen", "group": "Utiliti", "icon": "\u25A6", "title": "Kod QR: jana & imbas", "desc": "Jana kod QR (pautan, Wi-Fi, WhatsApp, kad nama\u2026) atau imbas kod QR daripada imej dan kamera.", "libs": ["qrgen", "jsqr"], "kw": "qr code generator pengimbas kod scan imbas camera kamera wifi whatsapp vcard" }, { "id": "qr-scan", "group": "Utiliti", "icon": "\u{1F50D}", "title": "Pengimbas kod QR", "desc": "Baca kod QR daripada imej atau kamera.", "libs": ["jsqr"], "kw": "qr scan imbas", "alias": "qr-gen", "arg": { "tab": "scan" } }, { "id": "units", "group": "Utiliti", "icon": "\u{1F4D0}", "title": "Penukar unit & mata wang", "desc": "Tukar panjang, berat, suhu, isi padu, kelajuan dan mata wang (kadar manual).", "libs": [], "kw": "unit converter currency mata wang" }, { "id": "notes", "group": "Utiliti", "icon": "\u{1F4D3}", "title": "Papan nota & whiteboard", "desc": "Tulis nota dan lukis pada kanvas. Eksport sebagai teks, PNG atau PDF.", "libs": ["pdflib"], "kw": "notes whiteboard nota lukis" }];
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => Array.prototype.slice.call(el.querySelectorAll(s));
@@ -21113,7 +21113,7 @@ const inkText = (p) => p < 1 ? p.toFixed(3) : p.toFixed(2);
 })();
 (function() {
   "use strict";
-  const MAXPX = 2e6, CAP = 320;
+  const MAXPX = 24e5, CAP = 320;
   const area = (r) => Math.max(0, r.w) * Math.max(0, r.h);
   const interArea = (a, b) => {
     const x0 = Math.max(a.x, b.x), y0 = Math.max(a.y, b.y), x1 = Math.min(a.x + a.w, b.x + b.w), y1 = Math.min(a.y + a.h, b.y + b.h);
@@ -21212,269 +21212,809 @@ const inkText = (p) => p < 1 ? p.toFixed(3) : p.toFixed(2);
     };
     return above(22, 0.2) || (b.src === "box" ? above(80, 0.6) : "");
   }
-  async function page(pdf, n, VS, acro) {
-    const t0 = Date.now(), pg = await pdf.getPage(n), vp = pg.getViewport({ scale: 1 });
-    const sc = Math.min(1.6, Math.sqrt(MAXPX / (VS.w * VS.h)));
-    const cv = await renderPageToCanvas(pdf, n, { scale: sc, maxPixels: MAXPX });
-    const W = cv.width, H = cv.height, kx = W / VS.w, ky = H / VS.h, k = (kx + ky) / 2;
-    const data = cv.getContext("2d").getImageData(0, 0, W, H).data;
-    cv.width = cv.height = 0;
-    const dark = new Uint8Array(W * H);
-    for (let i = 0, j = 0; i < dark.length; i++, j += 4) dark[i] = data[j] * 77 + data[j + 1] * 150 + data[j + 2] * 29 >> 8 < 170 ? 1 : 0;
-    const stack = new Int32Array(W * H);
-    {
-      const seen = new Uint8Array(W * H), mem = [];
-      for (let p0 = 0; p0 < dark.length; p0++) {
-        if (!dark[p0] || seen[p0]) continue;
-        let sp = 0, cnt = 0, minx = 1e9, maxx = -1, miny = 1e9, maxy = -1;
-        mem.length = 0;
-        stack[sp++] = p0;
-        seen[p0] = 1;
-        while (sp) {
-          const p = stack[--sp], px = p % W, py = p / W | 0;
-          cnt++;
-          if (cnt <= 8) mem.push(p);
-          if (px < minx) minx = px;
-          if (px > maxx) maxx = px;
-          if (py < miny) miny = py;
-          if (py > maxy) maxy = py;
-          for (let dy = -1; dy <= 1; dy++) {
-            const yy = py + dy;
-            if (yy < 0 || yy >= H) continue;
-            for (let dx = -1; dx <= 1; dx++) {
-              const xx = px + dx;
-              if (xx < 0 || xx >= W) continue;
-              const q = yy * W + xx;
-              if (dark[q] && !seen[q]) {
-                seen[q] = 1;
-                stack[sp++] = q;
-              }
-            }
-          }
-        }
-        if (cnt <= 6 && maxx - minx <= 2 && maxy - miny <= 2) for (const p of mem) dark[p] = 0;
-      }
+  const median = (a) => {
+    if (!a.length) return 0;
+    const s = a.slice().sort((p, q) => p - q);
+    return s[s.length >> 1];
+  };
+  function toGray(cv) {
+    const d = cv.getContext("2d").getImageData(0, 0, cv.width, cv.height).data, g = new Uint8Array(cv.width * cv.height);
+    for (let i = 0, j = 0; i < g.length; i++, j += 4) g[i] = d[j] * 77 + d[j + 1] * 150 + d[j + 2] * 29 >> 8;
+    return g;
+  }
+  function noiseOf(g, W, H) {
+    const hist = new Uint32Array(256);
+    let n = 0, c = 0, v = 0;
+    for (let y = 1; y < H; y += 3) for (let x = 1; x < W; x += 3) {
+      const p = y * W + x;
+      hist[Math.abs(g[p] - g[p - 1])]++;
+      n++;
     }
-    const blanks = [], P = (v) => v / k;
-    const lab = new Int32Array(W * H), boxes = [];
-    let nl = 0;
-    for (let y0 = 0; y0 < H; y0++) {
-      for (let x0 = 0; x0 < W; x0++) {
-        const p0 = y0 * W + x0;
-        if (dark[p0] || lab[p0]) continue;
-        nl++;
-        let sp = 0, ar = 0, minx = x0, maxx = x0, miny = y0, maxy = y0, touch = false;
-        stack[sp++] = p0;
-        lab[p0] = nl;
-        while (sp) {
-          const p = stack[--sp], px = p % W, py = p / W | 0;
-          ar++;
-          if (px < minx) minx = px;
-          else if (px > maxx) maxx = px;
-          if (py < miny) miny = py;
-          else if (py > maxy) maxy = py;
-          if (px === 0 || py === 0 || px === W - 1 || py === H - 1) touch = true;
-          let q;
-          if (px > 0) {
-            q = p - 1;
-            if (!dark[q] && !lab[q]) {
-              lab[q] = nl;
-              stack[sp++] = q;
-            }
-          }
-          if (px < W - 1) {
-            q = p + 1;
-            if (!dark[q] && !lab[q]) {
-              lab[q] = nl;
-              stack[sp++] = q;
-            }
-          }
-          if (py > 0) {
-            q = p - W;
-            if (!dark[q] && !lab[q]) {
-              lab[q] = nl;
-              stack[sp++] = q;
-            }
-          }
-          if (py < H - 1) {
-            q = p + W;
-            if (!dark[q] && !lab[q]) {
-              lab[q] = nl;
-              stack[sp++] = q;
-            }
-          }
-        }
-        if (touch || ar < 18) continue;
-        const bw = maxx - minx + 1, bh = maxy - miny + 1, wP = P(bw), hP = P(bh);
-        if (wP < 5 || hP < 5 || wP > 0.92 * VS.w || hP > 0.55 * VS.h) continue;
-        if (bw * bh - ar > Math.max(4, 0.012 * bw * bh)) continue;
-        const edge = (xa, xb, ya, yb) => {
-          let d = 0, c = 0;
-          for (let y = ya; y <= yb; y++) for (let x = xa; x <= xb; x++) {
-            c++;
-            d += dark[y * W + x];
-          }
-          return c ? d / c : 0;
-        };
-        const e1 = Math.max(edge(minx, maxx, Math.max(0, miny - 2), Math.max(0, miny - 1)), edge(minx, maxx, Math.max(0, miny - 1), Math.max(0, miny - 1)));
-        const e2 = Math.max(edge(minx, maxx, Math.min(H - 1, maxy + 1), Math.min(H - 1, maxy + 1)), edge(minx, maxx, Math.min(H - 1, maxy + 1), Math.min(H - 1, maxy + 2)));
-        const e3 = Math.max(edge(Math.max(0, minx - 2), Math.max(0, minx - 1), miny, maxy), edge(Math.max(0, minx - 1), Math.max(0, minx - 1), miny, maxy));
-        const e4 = Math.max(edge(Math.min(W - 1, maxx + 1), Math.min(W - 1, maxx + 1), miny, maxy), edge(Math.min(W - 1, maxx + 1), Math.min(W - 1, maxx + 2), miny, maxy));
-        if (Math.min(e1, e2, e3, e4) < 0.7) continue;
-        boxes.push({ x: minx / kx, y: miny / ky, w: bw / kx, h: bh / ky });
-        if (boxes.length > CAP * 2) break;
+    while (v < 255 && (c += hist[v]) < n * 0.6) v++;
+    return v;
+  }
+  function smooth3(g, W, H) {
+    const a = new Uint8Array(g.length), b = new Uint8Array(g.length);
+    for (let y = 0; y < H; y++) for (let x = 0, r = y * W; x < W; x++) a[r + x] = (g[r + (x ? x - 1 : x)] + g[r + x] + g[r + (x < W - 1 ? x + 1 : x)]) / 3;
+    for (let y = 0; y < H; y++) for (let x = 0, r = y * W, u = y ? r - W : r, d = y < H - 1 ? r + W : r; x < W; x++) b[r + x] = (a[u + x] + a[r + x] + a[d + x]) / 3;
+    return b;
+  }
+  function paperOf(g, W, H) {
+    const B = 8, w = Math.ceil(W / B), h2 = Math.ceil(H / B), m = new Float32Array(w * h2);
+    for (let by = 0; by < h2; by++) for (let bx = 0; bx < w; bx++) {
+      let s = 0, c = 0;
+      for (let y = by * B; y < Math.min(H, (by + 1) * B); y++) for (let x = bx * B; x < Math.min(W, (bx + 1) * B); x++) {
+        s += g[y * W + x];
+        c++;
       }
-      if (boxes.length > CAP * 2) break;
+      m[by * w + bx] = s / c;
     }
-    lab.fill(0);
-    boxes.sort((a, b) => a.y + a.h / 2 - (b.y + b.h / 2) || a.x - b.x);
-    const used = new Set(), small = boxes.filter((b) => b.w >= 6 && b.w <= 30 && b.h >= 8 && b.h <= 34);
-    const rows = [];
-    small.forEach((b) => {
-      const r = rows.find((rw) => Math.abs(rw.cy - (b.y + b.h / 2)) <= 2.5 && Math.abs(rw.h - b.h) <= 2.2);
-      if (r) r.list.push(b);
-      else rows.push({ cy: b.y + b.h / 2, h: b.h, list: [b] });
-    });
-    rows.forEach((rw) => {
-      rw.list.sort((a, b) => a.x - b.x);
-      let run = [rw.list[0]];
-      const flush = () => {
-        if (run.length >= 3) {
-          const x0 = run[0].x, x1 = run[run.length - 1].x + run[run.length - 1].w, y0 = Math.min(...run.map((r) => r.y)), y1 = Math.max(...run.map((r) => r.y + r.h));
-          blanks.push({ x: x0, y: y0, w: x1 - x0, h: y1 - y0, kind: "comb", n: run.length, cells: run.map((r) => ({ x: r.x - x0, w: r.w })), src: "comb" });
-          run.forEach((r) => used.add(r));
+    const pass = (src, r, across, mean) => {
+      const out = new Float32Array(src.length);
+      for (let y = 0; y < h2; y++) for (let x = 0; x < w; x++) {
+        let v = 0, c = 0;
+        for (let d = -r; d <= r; d++) {
+          const xx = across ? x + d : x, yy = across ? y : y + d;
+          if (xx < 0 || yy < 0 || xx >= w || yy >= h2) continue;
+          const q = src[yy * w + xx];
+          v = mean ? v + q : Math.max(v, q);
+          c++;
         }
-      };
-      for (let i = 1; i < rw.list.length; i++) {
-        const prev = run[run.length - 1], cur = rw.list[i], gap = cur.x - (prev.x + prev.w);
-        if (gap >= -1 && gap <= 4 && Math.abs(cur.w - prev.w) <= 2.2) run.push(cur);
-        else {
-          flush();
-          run = [cur];
-        }
+        out[y * w + x] = mean ? v / c : v;
       }
-      flush();
-    });
-    boxes.forEach((b) => {
-      if (used.has(b)) return;
-      if (b.w <= 22 && b.h <= 22 && b.w / b.h >= 0.7 && b.w / b.h <= 1.45) blanks.push({ x: b.x, y: b.y, w: b.w, h: b.h, kind: "check", src: "box" });
-      else if (b.w >= 14 && b.h >= 8) blanks.push({ x: b.x, y: b.y, w: b.w, h: b.h, kind: "text", multi: b.h >= 38, src: "box" });
-    });
-    const minL = Math.max(10, Math.round(26 * k)), maxT = Math.max(2, Math.round(3.2 * k)), lines = [];
+      return out;
+    };
+    const top = pass(pass(m, 6, true), 6, false), out = pass(pass(top, 2, true, true), 2, false, true);
+    return (x, y) => out[(y >> 3) * w + (x >> 3)];
+  }
+  function skewOf(g, W, H, contrast, d) {
+    const pts = [];
+    for (let y = d; y < H - d; y++) for (let x = 1; x < W - 1; x += 3) {
+      const p = y * W + x;
+      if (g[p - d * W] - g[p] > contrast && g[p + d * W] - g[p] > contrast) pts.push(x, y);
+    }
+    if (pts.length < 400) return 0;
+    const step = 2 * Math.max(1, Math.floor(pts.length / 6e4)), off = Math.ceil(W * 0.07), hist = new Float64Array(H + 2 * off);
+    const score = (a) => {
+      const tn = Math.tan(a);
+      hist.fill(0);
+      for (let i = 0; i < pts.length; i += step) hist[pts[i + 1] - pts[i] * tn + off | 0]++;
+      let s = 0;
+      for (let i = 0; i < hist.length; i++) s += hist[i] * hist[i];
+      return s;
+    };
+    const deg = Math.PI / 180, flat = score(0);
+    let best = 0, top = flat;
+    const tryAt = (a) => {
+      const s = score(a);
+      if (s > top) {
+        top = s;
+        best = a;
+      }
+    };
+    for (let i = -30; i <= 30; i++) tryAt(i * 0.1 * deg);
+    const mid = best;
+    for (let i = -3; i <= 3; i++) tryAt(mid + i * 0.025 * deg);
+    return top > flat * 1.04 ? best : 0;
+  }
+  function findLines(m, outer, inner, at, minLen, gapMax) {
+    const out = [];
     let open = [];
-    for (let y = 0; y < H; y++) {
-      const row = y * W, runs2 = [];
-      let x = 0;
-      while (x < W) {
-        if (!dark[row + x]) {
-          x++;
+    for (let u = 0; u < outer; u++) {
+      const next = [];
+      let v = 0;
+      while (v < inner) {
+        if (!m[at(u, v)]) {
+          v++;
           continue;
         }
-        const s = x;
-        let gap = 0;
-        while (x < W) {
-          if (dark[row + x]) {
+        const s = v;
+        let e = v, gap = 0;
+        while (v < inner && gap <= gapMax) {
+          if (m[at(u, v)]) {
+            e = v;
             gap = 0;
-          } else {
-            gap++;
-            if (gap > 2) break;
-          }
-          x++;
+          } else gap++;
+          v++;
         }
-        const e = x - gap;
-        if (e - s >= minL) runs2.push([s, e - 1]);
-      }
-      const next = [];
-      runs2.forEach((r) => {
-        let m = null;
-        for (const L of open) {
-          if (L.last === y - 1 && Math.min(L.x1, r[1]) - Math.max(L.x0, r[0]) >= 0.7 * Math.min(L.x1 - L.x0, r[1] - r[0])) {
-            m = L;
-            break;
-          }
+        if (e - s + 1 < minLen) continue;
+        let L = null;
+        for (const o of open) if (Math.min(o.a1, e) - Math.max(o.a0, s) >= 0.5 * Math.max(o.a1 - o.a0, e - s)) {
+          L = o;
+          break;
         }
-        if (m) {
-          m.x0 = Math.min(m.x0, r[0]);
-          m.x1 = Math.max(m.x1, r[1]);
-          m.y1 = y;
-          m.last = y;
-          next.push(m);
+        if (L) {
+          L.a0 = Math.min(L.a0, s);
+          L.a1 = Math.max(L.a1, e);
+          L.c1 = u;
         } else {
-          const L = { x0: r[0], x1: r[1], y0: y, y1: y, last: y };
-          lines.push(L);
-          next.push(L);
+          L = { a0: s, a1: e, c0: u, c1: u };
+          out.push(L);
         }
-      });
+        if (next.indexOf(L) < 0) next.push(L);
+      }
+      for (const o of open) if (u - o.c1 <= 1 && next.indexOf(o) < 0) next.push(o);
       open = next;
     }
-    const cellBoxes = blanks.filter((b) => b.src === "box" || b.src === "comb");
-    lines.forEach((L) => {
-      const th = L.y1 - L.y0 + 1, lenP = P(L.x1 - L.x0 + 1);
-      if (th > maxT || lenP < 26 || lenP > 0.9 * VS.w) return;
-      const yc = (L.y0 + L.y1) / 2 / ky, xa = L.x0 / kx, xb = (L.x1 + 1) / kx;
-      if (cellBoxes.some((c) => (Math.abs(yc - (c.y + c.h)) <= 3 || Math.abs(yc - c.y) <= 3) && Math.min(xb, c.x + c.w) - Math.max(xa, c.x) >= 0.6 * Math.min(xb - xa, c.w))) return;
-      const downs = (x) => {
-        const tot = Math.max(4, Math.round(8 * k));
-        let c = 0;
-        for (let d = 1; d <= tot; d++) {
-          const y = L.y1 + d;
-          if (y >= H) break;
-          let dk = 0;
-          for (let dx = -1; dx <= 1; dx++) {
-            const xx = x + dx;
-            if (xx >= 0 && xx < W) dk |= dark[y * W + xx];
-          }
-          c += dk;
-        }
-        return c / tot;
-      };
-      if (downs(L.x0 + 1) > 0.7 && downs(L.x1 - 1) > 0.7) return;
-      const lim = Math.round(18 * k);
-      let free = 0;
-      for (let d = 2; d <= lim; d++) {
-        const y = L.y0 - d;
-        if (y < 0) break;
-        let c = 0;
-        for (let x = L.x0 + 2; x <= L.x1 - 2; x++) c += dark[y * W + x];
-        if (c > Math.max(2, 0.012 * (L.x1 - L.x0))) break;
-        free = d;
+    return out;
+  }
+  function joinLines(ls, cTol, aTol) {
+    const out = [];
+    ls.sort((p, q) => p.a0 - q.a0);
+    for (const L of ls) {
+      const mid = (L.c0 + L.c1) / 2;
+      const m = out.find((o) => L.a0 <= o.a1 + aTol && Math.abs(mid - o.end) <= cTol);
+      if (!m) {
+        L.end = mid;
+        out.push(L);
+        continue;
       }
-      const fh = free / k;
-      if (fh < 8) return;
-      const hh = Math.min(fh - 1, 16);
-      blanks.push({ x: xa, y: L.y0 / ky - 1 - hh, w: xb - xa, h: hh, kind: "text", src: "line" });
+      if (L.a1 > m.a1) {
+        m.a1 = L.a1;
+        m.end = mid;
+      }
+      m.c0 = Math.min(m.c0, L.c0);
+      m.c1 = Math.max(m.c1, L.c1);
+    }
+    return out;
+  }
+  function runMean(g, W, H, r, down) {
+    const out = new Uint8Array(g.length), step = down ? W : 1, lines = down ? W : H, len = down ? H : W;
+    for (let u = 0; u < lines; u++) {
+      const base = down ? u : u * W;
+      let s = 0, c = 0;
+      for (let v = -r; v < len; v++) {
+        if (v + r < len) {
+          s += g[base + (v + r) * step];
+          c++;
+        }
+        if (v - r - 1 >= 0) {
+          s -= g[base + (v - r - 1) * step];
+          c--;
+        }
+        if (v >= 0) out[base + v * step] = s / c;
+      }
+    }
+    return out;
+  }
+  function regions(blocked, W, H, visit) {
+    const N = W * H, seen = new Uint8Array(N), stack = new Int32Array(N);
+    for (let p0 = 0; p0 < N; p0++) {
+      if (blocked[p0] || seen[p0]) continue;
+      let sp = 0, ar = 0, x0 = W, x1 = 0, y0 = H, y1 = 0, edge = false;
+      const go = (q) => {
+        if (!blocked[q] && !seen[q]) {
+          seen[q] = 1;
+          stack[sp++] = q;
+        }
+      };
+      go(p0);
+      while (sp) {
+        const p = stack[--sp], x = p % W, y = p / W | 0;
+        ar++;
+        if (x < x0) x0 = x;
+        if (x > x1) x1 = x;
+        if (y < y0) y0 = y;
+        if (y > y1) y1 = y;
+        if (!x || !y || x === W - 1 || y === H - 1) edge = true;
+        if (x) go(p - 1);
+        if (x < W - 1) go(p + 1);
+        if (y) go(p - W);
+        if (y < H - 1) go(p + W);
+      }
+      if (!edge) visit(x0, y0, x1 - x0 + 1, y1 - y0 + 1, ar);
+    }
+  }
+  function parts(m, W, H, visit) {
+    const lab = new Int32Array(W * H), stack = new Int32Array(W * H);
+    let id = 0;
+    for (let p0 = 0; p0 < m.length; p0++) {
+      if (!m[p0] || lab[p0]) continue;
+      id++;
+      let sp = 0, cnt = 0, x0 = W, x1 = 0, y0 = H, y1 = 0;
+      stack[sp++] = p0;
+      lab[p0] = id;
+      while (sp) {
+        const p = stack[--sp], px = p % W, py = p / W | 0;
+        cnt++;
+        if (px < x0) x0 = px;
+        if (px > x1) x1 = px;
+        if (py < y0) y0 = py;
+        if (py > y1) y1 = py;
+        for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+          const xx = px + dx, yy = py + dy, q = yy * W + xx;
+          if (xx >= 0 && xx < W && yy >= 0 && yy < H && m[q] && !lab[q]) {
+            lab[q] = id;
+            stack[sp++] = q;
+          }
+        }
+      }
+      visit({ id, cnt, x0, x1, y0, y1, w: x1 - x0 + 1, h: y1 - y0 + 1 }, lab);
+    }
+    return lab;
+  }
+  // Huruf dalam perkataan (3 atau lebih bentuk kecil yang berdekatan) bukan garisan atau bingkai
+  function wordMask(ink, W, H, k) {
+    const blobs = [], least = 3 * k, most = 16 * k, wide = 60 * k, box = 6 * k, straight = 10 * k;
+    const body = ink.slice(), long = 20 * k;
+    const wipe = (outer, inner, at) => {
+      for (let u = 0; u < outer; u++) for (let v = 0, s = 0, e = -1; v <= inner; v++) {
+        if (v < inner && ink[at(u, v)]) {
+          if (e < 0) s = v;
+          e = v;
+        } else if (e >= 0 && (v === inner || v - e > 2)) {
+          if (e - s + 1 >= long) for (let q = s; q <= e; q++) body[at(u, q)] = 0;
+          e = -1;
+        }
+      }
+    };
+    wipe(H, W, (y, x) => y * W + x);
+    wipe(W, H, (x, y) => y * W + x);
+    const lab = parts(body, W, H, (c, lab) => {
+      if (c.h < least || c.h > most || c.w > wide || c.w > c.h && c.cnt > 0.8 * c.w * c.h) return;
+      if (c.w >= box && c.h >= box) {
+        const has = (x, y) => lab[y * W + x] === c.id;
+        const side = (from, to, at) => {
+          let hit = 0;
+          for (let a = from; a <= to; a++) for (let d = 0; d < 3; d++) if (at(a, d)) {
+            hit++;
+            break;
+          }
+          return hit / (to - from + 1);
+        };
+        const outline = Math.min(side(c.x0, c.x1, (x, d) => has(x, c.y0 + d)), side(c.x0, c.x1, (x, d) => has(x, c.y1 - d)), side(c.y0, c.y1, (y, d) => has(c.x0 + d, y)), side(c.y0, c.y1, (y, d) => has(c.x1 - d, y)));
+        if (outline >= 0.75) return;
+        // petak atau bulatan kosong yang lebih besar daripada huruf di sebelahnya ialah butang pilihan
+        if (Math.abs(c.w / c.h - 1) <= 0.22 && c.h >= 7.5 * k) {
+          let inner = 0, total = 0;
+          for (let y = c.y0 + (c.h >> 2); y <= c.y1 - (c.h >> 2); y++) for (let x = c.x0 + (c.w >> 2); x <= c.x1 - (c.w >> 2); x++) {
+            total++;
+            inner += has(x, y);
+          }
+          c.mark = inner <= 0.12 * total;
+        }
+      }
+      // bentuk lebar hanya dikira huruf bercantum jika tiada jalur lurus panjang (bukan bingkai)
+      if (c.w > most) {
+        for (let y = c.y0; y <= c.y1; y++) for (let x = c.x0, run = 0; x <= c.x1; x++) {
+          run = lab[y * W + x] === c.id ? run + 1 : 0;
+          if (run >= straight) return;
+        }
+      }
+      blobs.push(c);
+    });
+    blobs.sort((a, b) => a.x0 - b.x0);
+    const root = blobs.map((_, i) => i), gap = 2.4 * k;
+    const find = (i) => {
+      while (root[i] !== i) i = root[i] = root[root[i]];
+      return i;
+    };
+    for (let i = 0; i < blobs.length; i++) for (let j = i + 1; j < blobs.length && blobs[j].x0 <= blobs[i].x1 + gap; j++) {
+      const a = blobs[i], b = blobs[j];
+      if (Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0) >= 0.5 * Math.min(a.h, b.h)) root[find(j)] = find(i);
+    }
+    const groups = blobs.map(() => []);
+    blobs.forEach((c, i) => groups[find(i)].push(c));
+    const word = new Set();
+    groups.forEach((g) => {
+      if (!g.length) return;
+      const usual = median(g.filter((c) => !c.mark).map((c) => c.h));
+      const letters = g.filter((c) => !(c.mark && c.h > 1.15 * usual));
+      if (letters.reduce((n, c) => n + Math.max(1, Math.round(c.w / (0.6 * c.h))), 0) >= 3) letters.forEach((c) => word.add(c.id));
+    });
+    const mask = new Uint8Array(W * H);
+    for (let y = 1; y < H - 1; y++) for (let x = 1, p = y * W + 1; x < W - 1; x++, p++) if (lab[p] && word.has(lab[p])) mask[p] = mask[p - 1] = mask[p + 1] = mask[p - W] = mask[p + W] = 1;
+    return mask;
+  }
+  async function page(pdf, n, VS, acro) {
+    const t0 = Date.now(), pg = await pdf.getPage(n), vp = pg.getViewport({ scale: 1 });
+    const sc = Math.min(2, Math.sqrt(MAXPX / (VS.w * VS.h)));
+    let cv = await renderPageToCanvas(pdf, n, { scale: sc, maxPixels: MAXPX });
+    const W = cv.width, H = cv.height, N = W * H, k = (W / VS.w + H / VS.h) / 2;
+    const px = (v) => Math.max(1, Math.round(v * k)), P = (v) => v / k;
+    let g = toGray(cv);
+    const noisy = noiseOf(g, W, H) > 2;
+    if (noisy) g = smooth3(g, W, H);
+    let contrast = Math.max(14, 2.6 * noiseOf(g, W, H));
+    const d = Math.max(3, px(1.8));
+    const ang = skewOf(g, W, H, contrast, d);
+    if (Math.abs(ang) > 2e-3) {
+      const r = document.createElement("canvas");
+      r.width = W;
+      r.height = H;
+      const rx = r.getContext("2d"), sample = [];
+      for (let i = 0; i < N; i += 997) sample.push(g[i]);
+      const tone = median(sample);
+      rx.fillStyle = "rgb(" + tone + "," + tone + "," + tone + ")";
+      rx.fillRect(0, 0, W, H);
+      rx.translate(W / 2, H / 2);
+      rx.rotate(-ang);
+      rx.drawImage(cv, -W / 2, -H / 2);
+      cv.width = cv.height = 0;
+      cv = r;
+      g = toGray(cv);
+      if (noisy) g = smooth3(g, W, H);
+    }
+    cv.width = cv.height = 0;
+    const noise = noiseOf(g, W, H), paper = paperOf(g, W, H), inkT = Math.max(55, 6 * noise);
+    contrast = Math.max(14, 2.6 * noise);
+    const ink = new Uint8Array(N), hm = new Uint8Array(N), vm = new Uint8Array(N), all = new Uint8Array(N), tint = new Uint8Array(N);
+    const tintLo = noisy ? Math.max(8, Math.min(12, 2 * noise)) : 7, solid = g;
+    const hg = noisy ? runMean(g, W, H, px(1), false) : g, vg = noisy ? runMean(g, W, H, px(1), true) : g;
+    const faintLine = noisy ? Math.max(8, 1.7 * noise) : contrast;
+    const ridgeH = (a, p, y, c) => y >= d && y < H - d && a[p - d * W] - a[p] > c && a[p + d * W] - a[p] > c;
+    const ridgeV = (a, p, x, c) => x >= d && x < W - d && a[p - d] - a[p] > c && a[p + d] - a[p] > c;
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      const p = y * W + x, v = g[p], diff = paper(x, y) - v;
+      if (diff > inkT) ink[p] = 1;
+      else if (diff >= tintLo) tint[p] = 1;
+      hm[p] = ink[p] || ridgeH(hg, p, y, faintLine) ? 1 : 0;
+      vm[p] = ink[p] || ridgeV(vg, p, x, faintLine) ? 1 : 0;
+      all[p] = ink[p] || ridgeH(g, p, y, contrast) || ridgeV(g, p, x, contrast) ? 1 : 0;
+    }
+    const word = wordMask(ink, W, H, k);
+    // hanya cebisan pendek dibuang: bingkai sebenar (jalur panjang) kekal walaupun dekat teks
+    const unword = (arr, outer, inner, at, keep) => {
+      for (let u = 0; u < outer; u++) for (let v = 0, s = -1; v <= inner; v++) {
+        if (v < inner && arr[at(u, v)]) {
+          if (s < 0) s = v;
+        } else if (s >= 0) {
+          if (v - s < keep) for (let q = s; q < v; q++) if (word[at(u, q)]) arr[at(u, q)] = 0;
+          s = -1;
+        }
+      }
+    };
+    unword(hm, H, W, (y, x) => y * W + x, px(8));
+    unword(vm, W, H, (x, y) => y * W + x, px(8.5));
+    const gapMax = noisy ? 3 : 2, thin = px(4.2);
+    const side = Math.max(3, px(1.5));
+    const crowded = (L, flat) => {
+      let worst = 0;
+      for (const [from, to] of [[L.c0 - side, L.c0 - 2], [L.c1 + 2, L.c1 + side]]) {
+        let c = 0;
+        for (let a = L.a0 + 3; a <= L.a1 - 3; a++) for (let q = Math.max(0, from); q <= Math.min((flat ? H : W) - 1, to); q++) if (ink[flat ? q * W + a : a * W + q]) {
+          c++;
+          break;
+        }
+        worst = Math.max(worst, c / Math.max(1, L.a1 - L.a0 - 5));
+      }
+      return worst > 0.35;
+    };
+    const HL = joinLines(findLines(hm, H, W, (y, x) => y * W + x, px(6.5), gapMax).filter((L) => L.c1 - L.c0 < thin && !crowded(L, true)), px(1.5), px(4.5));
+    const VL = joinLines(findLines(vm, W, H, (x, y) => y * W + x, px(6.5), gapMax).filter((L) => L.c1 - L.c0 < thin && !crowded(L, false)), px(1.5), px(2.5));
+    const bar = new Uint8Array(N);
+    const paint = (x0, y0, x1, y1) => {
+      for (let y = Math.max(0, y0); y <= Math.min(H - 1, y1); y++) bar.fill(1, y * W + Math.max(0, x0), y * W + Math.min(W - 1, x1) + 1);
+    };
+    HL.forEach((L) => paint(L.a0 - 3, L.c0 - 1, L.a1 + 3, L.c1 + 1));
+    VL.forEach((L) => paint(L.c0 - 1, L.a0 - 3, L.c1 + 1, L.a1 + 3));
+    const inkShare = (arr, x0, y0, x1, y1) => {
+      let c = 0, t = 0;
+      for (let y = Math.max(0, y0 | 0); y <= Math.min(H - 1, y1 | 0); y++) for (let x = Math.max(0, x0 | 0); x <= Math.min(W - 1, x1 | 0); x++) {
+        t++;
+        c += arr[y * W + x];
+      }
+      return t ? c / t : 0;
+    };
+    const found = [], small = [], cells = [];
+    const add = (src, x, y, w, h2, kind, more) => found.push(Object.assign({ src, x: P(x), y: P(y), w: P(w), h: P(h2), kind }, more));
+    regions(bar, W, H, (x0, y0, bw, bh, ar) => {
+      if (cells.length >= CAP * 3 || bw < px(3.5) || bh < px(3.5) || bw > 0.96 * W || bh > 0.6 * H || ar < 0.86 * bw * bh) return;
+      const x1 = x0 + bw - 1, y1 = y0 + bh - 1;
+      if (Math.min(inkShare(bar, x0, y0 - 2, x1, y0 - 1), inkShare(bar, x0, y1 + 1, x1, y1 + 2), inkShare(bar, x0 - 2, y0, x0 - 1, y1), inkShare(bar, x1 + 1, y0, x1 + 2, y1)) < 0.45) return;
+      cells.push({ x0: x0 - 1, y0: y0 - 1, x1: x1 + 1, y1: y1 + 1 });
+    });
+    const boxy = (c) => {
+      const inkNear = (x, y) => {
+        for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) if (ink[(y + dy) * W + x + dx]) return true;
+        return false;
+      };
+      const outer = (x, y, dx, dy) => {
+        let i = 0;
+        for (; i < px(2.5) && !ink[y * W + x]; i++) {
+          x += dx;
+          y += dy;
+        }
+        for (; i < px(6) && ink[(y + dy) * W + x + dx]; i++) {
+          x += dx;
+          y += dy;
+        }
+        return dx ? x : y;
+      };
+      const cx = c.x0 + c.x1 >> 1, cy = c.y0 + c.y1 >> 1;
+      for (const [x, y] of [[c.x0 + 3, c.y0 + 3], [c.x1 - 3, c.y0 + 3], [c.x0 + 3, c.y1 - 3], [c.x1 - 3, c.y1 - 3]]) if (ink[y * W + x]) return false;
+      const l = outer(c.x0 + 3, cy, -1, 0), r = outer(c.x1 - 3, cy, 1, 0), t = outer(cx, c.y0 + 3, 0, -1), u = outer(cx, c.y1 - 3, 0, 1);
+      return [[l, t], [r, t], [l, u], [r, u]].filter(([x, y]) => inkNear(x, y)).length >= 2;
+    };
+    const fillCell = (c) => {
+      const w = c.x1 - c.x0 + 1, h2 = c.y1 - c.y0 + 1;
+      let cnt = 0, mx0 = W, mx1 = 0, my0 = H, my1 = 0;
+      const m = Math.min(px(1.6), Math.floor(Math.min(w, h2) / 5));
+      for (let y = c.y0 + m; y <= c.y1 - m; y++) for (let x = c.x0 + m; x <= c.x1 - m; x++) {
+        if (!ink[y * W + x]) continue;
+        cnt++;
+        if (x < mx0) mx0 = x;
+        if (x > mx1) mx1 = x;
+        if (y < my0) my0 = y;
+        if (y > my1) my1 = y;
+      }
+      const wp = P(w), hp = P(h2);
+      if (cnt <= Math.max(5, 3e-3 * w * h2)) {
+        // lejang petak yang kabur atau tebal mengecilkan bahagian dalamnya; petak kecil mesti lulus ujian bucu
+        if (wp >= 4.5 && wp <= 31 && hp >= 4.5 && hp <= 34 && (wp >= 8 && hp >= 8 || boxy(c))) small.push(c);
+        else if (wp >= 14 && hp >= 8) add("box", c.x0, c.y0, w, h2, "text", { multi: hp >= 36 });
+      } else if (hp >= 26 && hp <= 170 && wp >= 40 && my1 - my0 < 0.6 * h2 && P(c.y1 - my1) >= 12) {
+        add("box", c.x0 + px(2), my1 + px(1.5), w - px(4), c.y1 - my1 - px(3), "text", { multi: P(c.y1 - my1) >= 32 });
+      }
+    };
+    cells.forEach(fillCell);
+    {
+      // bentuk melengkung (butang bulat, kotak bucu bulat) dicari daripada semua lejang
+      const wall = new Uint8Array(N);
+      for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) {
+        const p = y * W + x;
+        if (all[p] && !word[p]) wall[p] = wall[p - 1] = wall[p + 1] = wall[p - W] = wall[p + W] = 1;
+      }
+      regions(wall, W, H, (x0, y0, bw, bh, ar) => {
+        const wp = P(bw), hp = P(bh), fill = ar / (bw * bh), x1 = x0 + bw - 1, y1 = y0 + bh - 1;
+        if (bw < px(4.5) || bh < px(4.5) || bw > 0.96 * W || bh > 0.6 * H) return;
+        if (wp >= 5.8 && hp >= 5.8 && wp <= 17 && hp <= 17 && wp / hp >= 0.75 && wp / hp <= 1.33) {
+          if (fill < 0.64 || fill > 0.92) return;
+          // gelang diukur dari tepi luar lejang bulatan itu sendiri (imbasan kabur menebalkannya)
+          const mx = x0 + x1 >> 1, my = y0 + y1 >> 1;
+          const reach = (x, y, dx, dy) => {
+            let i = 1;
+            while (i < px(1.5) && !ink[(y + dy * i) * W + x + dx * i]) i++;
+            while (i < px(4.5) && ink[(y + dy * i) * W + x + dx * i]) i++;
+            return i - 1;
+          };
+          const l = x0 - reach(x0, my, -1, 0), r = x1 + reach(x1, my, 1, 0), t0 = y0 - reach(mx, y0, 0, -1), u = y1 + reach(mx, y1, 0, 1);
+          const inner = px(0.6), outer = px(1.7);
+          let c = 0, t = 0;
+          for (let y = Math.max(0, t0 - outer); y <= Math.min(H - 1, u + outer); y++) for (let x = Math.max(0, l - outer); x <= Math.min(W - 1, r + outer); x++) {
+            if (x >= l - inner && x <= r + inner && y >= t0 - inner && y <= u + inner) continue;
+            t++;
+            c += ink[y * W + x] && !word[y * W + x] ? 1 : 0;
+          }
+          if (c <= 0.1 * t) add("box", x0 - 1, y0 - 1, bw + 2, bh + 2, "check");
+        } else if (wp >= 30 && hp >= 10 && fill >= 0.9) {
+          const box = { x: P(x0), y: P(y0), w: wp, h: hp };
+          if (!found.some((o) => overlapMin(o, box) > 0.5)) fillCell({ x0: x0 - 1, y0: y0 - 1, x1: x1 + 1, y1: y1 + 1 });
+        }
+      });
+    }
+    small.sort((a, b) => a.y0 + a.y1 - (b.y0 + b.y1) || a.x0 - b.x0);
+    const rows = [];
+    small.forEach((c) => {
+      const r = rows.find((q) => Math.abs(q.cy - (c.y0 + c.y1) / 2) <= px(2.5) && Math.abs(q.h - (c.y1 - c.y0)) <= px(2.8));
+      if (r) r.list.push(c);
+      else rows.push({ cy: (c.y0 + c.y1) / 2, h: c.y1 - c.y0, list: [c] });
+    });
+    rows.forEach((row) => {
+      row.list.sort((a, b) => a.x0 - b.x0);
+      let run = [];
+      const flush = () => {
+        if (!run.length) return;
+        const gaps = run.slice(1).map((c, i) => P(c.x0 - run[i].x1)), shared = gaps.every((v) => v <= 4.2);
+        if (run.length >= 3 || run.length === 2 && shared) {
+          const x0 = run[0].x0, x1 = run[run.length - 1].x1, y0 = Math.min(...run.map((c) => c.y0)), y1 = Math.max(...run.map((c) => c.y1));
+          add("comb", x0, y0, x1 - x0, y1 - y0, "comb", { n: run.length, cells: run.map((c) => ({ x: P(c.x0 - x0), w: P(c.x1 - c.x0) })) });
+        } else run.forEach((c) => {
+          const w = c.x1 - c.x0 + 1, h2 = c.y1 - c.y0 + 1;
+          if (P(w) <= 24 && P(h2) <= 24 && w / h2 >= 0.65 && w / h2 <= 1.5) add("box", c.x0, c.y0, w, h2, "check");
+          else if (P(w) >= 14) add("box", c.x0, c.y0, w, h2, "text", { multi: false });
+        });
+        run = [];
+      };
+      row.list.forEach((c) => {
+        const last = run[run.length - 1];
+        if (last && !(P(c.x0 - last.x1) <= 4 && P(c.x0 - last.x1) >= -2 && Math.abs(c.x1 - c.x0 - (last.x1 - last.x0)) <= px(2.8))) flush();
+        run.push(c);
+      });
+      flush();
+    });
+    const lineField = (x0, x1, y, src, skip) => {
+      const len = x1 - x0, limit = px(18), most = Math.max(2, 0.012 * len);
+      let clear = 0;
+      for (let q = skip; q <= limit; q++) {
+        const yy = y - q;
+        if (yy < 0) break;
+        let c = 0;
+        for (let x = x0 + 3; x <= x1 - 3; x++) c += hm[yy * W + x];
+        if (c > most) break;
+        clear = q;
+      }
+      if (P(clear) < 8) return;
+      const h2 = Math.min(clear - px(1), px(16));
+      add(src, x0, y - px(1) - h2, len, h2, "text");
+    };
+    const onCell = (L) => cells.some((c) => (Math.abs((L.c0 + L.c1) / 2 - c.y0) <= px(2.5) || Math.abs((L.c0 + L.c1) / 2 - c.y1) <= px(2.5)) && Math.min(L.a1, c.x1) - Math.max(L.a0, c.x0) >= 0.6 * Math.min(L.a1 - L.a0, c.x1 - c.x0));
+    const longRule = (L) => P(L.a1 - L.a0) > 0.74 * VS.w;
+    const writing = (L) => HL.some((o) => o !== L && Math.abs(P(o.a1 - L.a1)) <= 6 && Math.min(o.a1, L.a1) - Math.max(o.a0, L.a0) >= 0.7 * Math.min(o.a1 - o.a0, L.a1 - L.a0) && P(Math.abs(o.c0 - L.c0)) >= 11 && P(Math.abs(o.c0 - L.c0)) <= 40);
+    const climbs = (x, from) => {
+      let t = 0;
+      for (let y = from - 1; y >= 0; y--) {
+        const r = y * W;
+        if (!(vm[r + x] || vm[r + x - 1] || vm[r + x + 1])) break;
+        t++;
+      }
+      return t;
+    };
+    HL.forEach((L) => {
+      const len = L.a1 - L.a0;
+      if (P(len) < 24 || P(len) > 0.92 * VS.w) return;
+      if (P(len) >= 45) {
+        const ticks = [];
+        let run = [];
+        const stroke = L.c1 - L.c0 + 1;
+        for (let x = Math.max(1, L.a0 - 2); x <= Math.min(W - 2, L.a1 + 2); x++) {
+          // mula dari bawah garisan supaya sisa kecondongan tidak memutuskan takik
+          const t = Math.max(0, climbs(x, L.c1 + 1) - stroke);
+          if (t >= px(3) && t <= px(13)) run.push([x, t]);
+          else if (run.length) {
+            if (run.length <= px(4)) ticks.push({ x: (run[0][0] + run[run.length - 1][0]) / 2, t: median(run.map((r) => r[1])) });
+            run = [];
+          }
+        }
+        if (run.length && run.length <= px(4)) ticks.push({ x: (run[0][0] + run[run.length - 1][0]) / 2, t: median(run.map((r) => r[1])) });
+        const gaps = ticks.slice(1).map((q, i) => q.x - ticks[i].x), mg = median(gaps);
+        // takik yang kabur (jarak dua kali ganda) diisi semula
+        for (let i = gaps.length - 1; i >= 0; i--) if (Math.abs(P(gaps[i] - 2 * mg)) <= 3.5 && gaps.filter((v) => Math.abs(P(v - mg)) <= 2.5).length >= 0.6 * gaps.length) {
+          const mid = (ticks[i].x + ticks[i + 1].x) / 2;
+          ticks.splice(i + 1, 0, { x: mid, t: ticks[i].t });
+          gaps.splice(i, 1, mid - ticks[i].x, ticks[i + 2].x - mid);
+        }
+        if (ticks.length >= 4 && P(mg) >= 8 && P(mg) <= 30 && gaps.every((v) => Math.abs(P(v - mg)) <= 2.5)) {
+          const x0 = ticks[0].x, x1 = ticks[ticks.length - 1].x, high = Math.max(px(14), median(ticks.map((q) => q.t)) + px(3));
+          add("comb", x0, L.c0 - high, x1 - x0, high, "comb", { n: ticks.length - 1, cells: gaps.map((v, i) => ({ x: P(ticks[i].x - x0), w: P(v) })) });
+          return;
+        }
+      }
+      if (onCell(L)) return;
+      if (P(len) < 40 && P(L.c1 - L.c0) > 2.5) return;
+      // garisan atas sebuah kotak yang bingkainya tidak lengkap: ruang di bawahnya sudah diwakili garisan bawah
+      if (HL.some((m) => m !== L && P(m.c0 - L.c0) >= 8 && P(m.c0 - L.c0) <= 40 && m.a0 <= L.a0 + px(3) && m.a1 >= L.a1 - px(3) && VL.some((v) => (Math.abs(v.c0 - m.a0) <= px(5) || Math.abs(v.c0 - m.a1) <= px(5)) && Math.abs(v.a0 - L.c0) <= px(3) && v.a1 >= m.c0 - px(3)))) return;
+      if (longRule(L) && !writing(L)) return;
+      if (climbs(L.a0 + 2, L.c0) > px(14) && climbs(L.a1 - 2, L.c0) > px(14)) return;
+      let under = 0;
+      for (let x = L.a0 + 3; x <= L.a1 - 3; x++) for (let y = L.c1 + 2; y <= L.c1 + Math.max(3, px(1.5)) && y < H; y++) if (ink[y * W + x]) {
+        under++;
+        break;
+      }
+      if (under > 0.2 * (L.a1 - L.a0 - 5)) return;
+      const from = Math.max(0, L.c0 - px(6)), to = L.c0 - px(1.5), pieces = [];
+      for (let x = L.a0, s = -1; x <= L.a1 + 1; x++) {
+        let block = x > L.a1;
+        for (let y = from; y <= to && !block; y++) block = ink[y * W + x] === 1;
+        if (!block) {
+          if (s < 0) s = x;
+        } else if (s >= 0) {
+          pieces.push([s, x - 1]);
+          s = -1;
+        }
+      }
+      const split = pieces.filter((q) => P(q[1] - q[0]) >= 22);
+      if (split.length >= 2) split.forEach((q) => lineField(q[0], q[1] + 1, L.c0, "line", px(1.5)));
+      else lineField(L.a0, L.a1 + 1, L.c0, "line", px(1.5));
+    });
+    const dots = [], brackets = [];
+    parts(all, W, H, (c, lab) => {
+      if (P(c.h) <= 3.4 && P(c.w) <= 14 && c.cnt >= 3) {
+        let s = 0, m = 0;
+        for (let y = c.y0; y <= c.y1; y++) for (let x = c.x0; x <= c.x1; x++) if (lab[y * W + x] === c.id) {
+          s += paper(x, y) - solid[y * W + x];
+          m++;
+        }
+        if (s / m >= Math.max(24, 3.5 * noise)) dots.push({ x: (c.x0 + c.x1) / 2, y: (c.y0 + c.y1) / 2, x0: c.x0, x1: c.x1 });
+      } else if (P(c.h) >= 7 && P(c.h) <= 17 && c.w <= 0.46 * c.h) {
+        const ext = px(1.3), faint = Math.max(22, 2.5 * noise);
+        const mid = (ya, yb) => {
+          let lo = W, hi = -1;
+          for (let y = Math.max(0, Math.round(ya)); y <= Math.min(H - 1, Math.round(yb)); y++) for (let x = Math.max(0, c.x0 - ext); x <= Math.min(W - 1, c.x1 + ext); x++) if (paper(x, y) - solid[y * W + x] > faint) {
+            if (x < lo) lo = x;
+            if (x > hi) hi = x;
+          }
+          return (lo + hi) / 2;
+        };
+        const a = mid(c.y0, c.y0 + c.h * 0.12), b = mid(c.y0 + c.h * 0.35, c.y0 + c.h * 0.65), e = mid(c.y1 - c.h * 0.12, c.y1);
+        const side = (from, to, ya, yb) => {
+          let s = 0, m = 0;
+          for (let y = Math.max(0, Math.round(ya)); y <= Math.min(H - 1, Math.round(yb)); y++) for (let x = Math.max(0, from); x <= Math.min(W - 1, to); x++) {
+            s += Math.max(0, paper(x, y) - solid[y * W + x]);
+            m++;
+          }
+          return m ? s / m : 0;
+        };
+        const serif = (from, to) => {
+          const midDark = side(from, to, c.y0 + c.h * 0.35, c.y0 + c.h * 0.65);
+          return Math.min(side(from, to, c.y0 - 1, c.y0 + 1), side(from, to, c.y1 - 1, c.y1 + 1)) - midDark;
+        };
+        const right = serif(c.x1 + 1, c.x1 + px(1.3)), left = serif(c.x0 - px(1.3), c.x0 - 1);
+        const bent = (p, q) => Math.min(p, q) >= 0.5 && p + q >= 1.5;
+        const open = bent(a - b, e - b) || right > 7 && left < 4, close = bent(b - a, b - e) || left > 7 && right < 4;
+        if (open || close) brackets.push({ open, x0: c.x0, x1: c.x1, y0: c.y0, y1: c.y1 });
+      }
+    });
+    brackets.sort((a, b) => a.x0 - b.x0);
+    brackets.forEach((l) => {
+      if (!l.open) return;
+      const r = brackets.find((q) => !q.open && q.x0 > l.x1 && P(q.x0 - l.x1) >= 1.8 && P(q.x0 - l.x1) <= 34 && Math.abs(P(q.y0 + q.y1 - l.y0 - l.y1)) <= 4);
+      if (r && inkShare(ink, l.x1 + 2, l.y0 + 2, r.x0 - 2, l.y1 - 2) <= 0.02) {
+        // ruang "( )" sempit: kawasan ketik dilebarkan sama rata, tanda tetap di tengah
+        const wide = Math.max(r.x0 - l.x1 - 1, px(8));
+        add("box", (l.x1 + r.x0 - wide) / 2, l.y0, wide, l.y1 - l.y0, "check");
+      }
+    });
+    dots.sort((a, b) => a.x - b.x);
+    // dua titik bertindih menegak ialah tanda ":" pada label, bukan sebahagian garisan titik
+    const paired = new Set(dots.filter((a, i) => dots.slice(Math.max(0, i - 6), i + 7).some((b) => b !== a && Math.abs(P(b.x - a.x)) <= 1.2 && Math.abs(P(b.y - a.y)) >= 2.8 && Math.abs(P(b.y - a.y)) <= 7.8)));
+    let chains = [];
+    const closed = [];
+    dots.forEach((q) => {
+      if (paired.has(q)) return;
+      let best = null;
+      for (const c of chains) {
+        const last = c[c.length - 1];
+        if (Math.abs(P(q.y - last.y)) <= 1.4 && q.x > last.x && P(q.x0 - last.x1) <= 6.5 && (!best || Math.abs(q.y - last.y) < Math.abs(q.y - best[best.length - 1].y))) best = c;
+      }
+      if (best) best.push(q);
+      else chains.push([q]);
+      if (chains.length > 300) {
+        chains = chains.filter((c) => {
+          if (P(q.x - c[c.length - 1].x) <= 12) return true;
+          if (c.length >= 10) closed.push(c);
+          return false;
+        });
+      }
+    });
+    const joined = [];
+    closed.concat(chains).filter((c) => c.length >= 3).sort((a, b) => a[0].x - b[0].x).forEach((c) => {
+      const y = median(c.map((q) => q.y));
+      const o = joined.find((j) => {
+        const end = j.c[j.c.length - 1].x;
+        return Math.abs(P(j.y - y)) <= 1.6 && c[0].x > end && P(c[0].x - end) <= 30 && inkShare(ink, end + 3, y - px(8), c[0].x - 3, y - px(1.8)) <= 0.01;
+      });
+      if (o) o.c = o.c.concat(c);
+      else joined.push({ c, y });
+    });
+    joined.forEach(({ c }) => {
+      if (c.length < 6 || P(c[c.length - 1].x1 - c[0].x0) < 30) return;
+      const gaps = c.slice(1).map((q, i) => q.x0 - c[i].x1), mg = Math.max(1, median(gaps));
+      if (P(mg) > 6 || gaps.filter((v) => v <= Math.max(2.5 * mg, mg + px(3.5))).length < 0.75 * gaps.length) return;
+      lineField(c[0].x0, c[c.length - 1].x1 + 1, Math.round(median(c.map((q) => q.y))), "leader", px(2.5));
+    });
+    parts(tint, W, H, (c, lab) => {
+      const edge = px(14);
+      if (P(c.w) < 30 || P(c.h) < 9 || P(c.h) > 90 || c.x0 < edge || c.y0 < edge || c.x1 > W - edge || c.y1 > H - edge) return;
+      const rows = new Int32Array(c.h), cols = new Int32Array(c.w);
+      for (let y = c.y0; y <= c.y1; y++) for (let x = c.x0; x <= c.x1; x++) if (lab[y * W + x] === c.id) {
+        rows[y - c.y0]++;
+        cols[x - c.x0]++;
+      }
+      const trim = (list) => {
+        let top = 0, from = 0, to = list.length - 1;
+        list.forEach((v) => top = Math.max(top, v));
+        while (from < to && list[from] < 0.6 * top) from++;
+        while (to > from && list[to] < 0.6 * top) to--;
+        return [from, to];
+      };
+      const [ya, yb] = trim(rows), [xa, xb] = trim(cols), x0 = c.x0 + xa, y0 = c.y0 + ya, bw = xb - xa + 1, bh = yb - ya + 1;
+      let cnt = 0;
+      for (let y = y0; y < y0 + bh; y++) for (let x = x0; x < x0 + bw; x++) if (lab[y * W + x] === c.id) cnt++;
+      const w = P(bw), h2 = P(bh);
+      if (w >= 30 && h2 >= 9 && h2 <= 72 && cnt >= 0.82 * bw * bh && inkShare(ink, x0 + 3, y0 + 3, x0 + bw - 4, y0 + bh - 4) <= 4e-3) add("box", x0, y0, bw, bh, "text", { multi: h2 >= 36, tint: true });
     });
     const runs = await textRuns(pg, vp);
+    // kedudukan titik dalam lapisan teks dianggar mengikut lebar huruf, bukan bilangan huruf
+    const gauge = document.createElement("canvas").getContext("2d");
+    if (gauge) gauge.font = "20px Arial,sans-serif";
+    const widthOf = (s) => gauge ? gauge.measureText(s).width : s.length;
     runs.forEach((r) => {
-      const re = /[._…·]{4,}/g;
-      let m, len = r.s.length || 1, wTot = r.x1 - r.x0;
+      const re = /[._\u2026\u00B7]{4,}/g;
+      let m, full = widthOf(r.s) || 1, wTot = r.x1 - r.x0;
       while (m = re.exec(r.s)) {
-        const xa = r.x0 + wTot * m.index / len, xb = r.x0 + wTot * (m.index + m[0].length) / len;
+        const xa = r.x0 + wTot * widthOf(r.s.slice(0, m.index)) / full, xb = r.x0 + wTot * widthOf(r.s.slice(0, m.index + m[0].length)) / full;
         if (xb - xa < 24) continue;
-        blanks.push({ x: xa, y: r.base - 11.5, w: xb - xa, h: 13.5, kind: "text", src: "leader", pre: r.s.slice(0, m.index) });
+        found.push({ src: "leader", est: true, x: xa, y: r.base - 12.5, w: xb - xa, h: 12, kind: "text", pre: r.s.slice(0, m.index) });
       }
     });
-    const pri = { comb: 0, box: 1, line: 2, leader: 3 };
-    blanks.sort((a, b) => pri[a.src] - pri[b.src] || area(b) - area(a));
+    const flat = found.filter((b) => b.src === "line" || b.src === "leader").sort((a, b) => a.x - b.x);
+    flat.forEach((a, i) => {
+      if (a.gone) return;
+      for (let j = i + 1; j < flat.length; j++) {
+        const b = flat[j];
+        if (b.gone || b.x > a.x + a.w + 1 || Math.abs(a.y + a.h - b.y - b.h) > 3.5) continue;
+        // ukuran daripada imej lebih tepat daripada anggaran lapisan teks
+        if (a.est && !b.est) {
+          a.x = b.x;
+          a.y = b.y;
+          a.w = b.w;
+          a.h = b.h;
+          a.est = false;
+        } else if (!(b.est && !a.est)) a.w = Math.max(a.x + a.w, b.x + b.w) - a.x;
+        if (b.src === "leader") a.src = "leader";
+        if (!a.pre && b.pre) a.pre = b.pre;
+        b.gone = true;
+      }
+    });
+    const rank = (b) => b.kind === "comb" ? 0 : b.kind === "check" ? 1 : b.src === "box" ? b.tint ? 4 : 2 : b.src === "leader" ? 3 : 5;
+    found.sort((a, b) => rank(a) - rank(b) || area(b) - area(a));
     const acc = [];
-    blanks.forEach((b) => {
-      if (b.x < 0 || b.y < 0 || b.x + b.w > VS.w + 1 || b.y + b.h > VS.h + 1) {
-        b.x = Math.max(0, b.x);
-        b.y = Math.max(0, b.y);
-        b.w = Math.min(b.w, VS.w - b.x);
-        b.h = Math.min(b.h, VS.h - b.y);
-      }
+    const take = (b) => {
       if (!(b.w > 3 && b.h > 3)) return;
-      if ((acro || []).some((a) => overlapMin(a, b) > 0.35)) return;
-      if (acc.some((o) => overlapMin(o, b) > 0.5 && b.kind === "check" === (o.kind === "check"))) return;
+      if (b.src !== "comb" && b.kind !== "check" && b.src !== "box" && inkShare(ink, b.x * k + 3, b.y * k + 2, (b.x + b.w) * k - 3, (b.y + b.h) * k - 3) > 0.05) return;
+      if (acc.some((o) => overlapMin(o, b) > 0.45 && (o.kind === "comb" || b.kind === "check" === (o.kind === "check")))) return;
+      // garisan yang sebenarnya bingkai atas sebuah kotak
+      if (b.src === "line" && acc.some((o) => o.src === "box" && o.kind !== "check" && Math.abs(b.y + b.h + 1 - o.y) <= 4 && Math.min(o.x + o.w, b.x + b.w) - Math.max(o.x, b.x) >= 0.6 * b.w)) return;
       acc.push(b);
+    };
+    found.forEach((b) => b.gone || take(b));
+    const colons = [];
+    dots.forEach((a, i) => {
+      for (let j = i - 6; j <= i + 6; j++) {
+        const b = dots[j];
+        if (!b || b === a || Math.abs(P(b.x - a.x)) > 1.2 || P(b.y - a.y) < 2.8 || P(b.y - a.y) > 7.8) continue;
+        colons.push({ x: Math.max(a.x1, b.x1), top: a.y, bot: b.y });
+      }
     });
-    acc.sort((a, b) => a.y - b.y || a.x - b.x);
-    const out = acc.slice(0, CAP).map((b, i) => {
+    colons.forEach((c) => {
+      const ya = Math.round(c.top - px(2.5)), yb = Math.round(c.bot + px(1.5)), end = Math.round(W * 0.96);
+      const busy = (x) => {
+        let c = 0;
+        for (let y = ya; y <= yb; y++) c += (all[y * W + x] | bar[y * W + x]) + (all[y * W + x + 1] | bar[y * W + x + 1]);
+        return c >= 3;
+      };
+      let x = Math.round(c.x + px(2.5));
+      // label di dalam baris jadual: ruang kosong berakhir pada dinding sel itu
+      const row = cells.find((q) => q.x0 < c.x && q.x1 > c.x && q.y0 < c.top && q.y1 > c.bot && P(q.y1 - q.y0) <= 40);
+      while (x < (row ? row.x1 - 1 : end) && !busy(x)) x++;
+      let from = 0;
+      for (let q = Math.round(c.x - px(2.5)); q > 0 && q >= Math.round(c.x - px(130)) && !from; q--) if (busy(q)) from = q;
+      for (let q = from - 1; q > 0 && from - q <= px(10); q--) if (busy(q)) from = q;
+      const label = from > 0, labelX = P(from);
+      const room = P(x - c.x), cx = P(c.x), cy = P((c.top + c.bot) / 2);
+      if (!label || room < (row ? 40 : 48)) return;
+      if (acc.some((o) => o.x < cx + Math.max(90, Math.min(room, 230) + 14) && o.x + o.w > cx + 4 && Math.abs(o.y + o.h / 2 - cy) <= 17)) return;
+      if (!row && acc.some((o) => o.x < cx + 60 && o.x + o.w > labelX + 4 && o.y >= cy - 4 && o.y <= cy + 30)) return;
+      if (!row && cells.some((q) => P(q.y0) >= cy - 2 && P(q.y0) <= cy + 26 && P(q.x0) < cx + 60 && P(q.x1) > labelX + 4)) return;
+      // dalam sel jadual, ruang dikepit di dalam bingkai sel
+      const top = row ? Math.max(cy - 8, P(row.y0) + 1.5) : cy - 8, bottom = row ? Math.min(cy + 4, P(row.y1) - 1.5) : cy + 4;
+      take({ src: "line", x: cx + 5, y: top, w: row ? room - 9 : Math.min(room - 9, 230), h: bottom - top, kind: "text" });
+    });
+    const cos = Math.cos(ang), sin = Math.sin(ang), turned = Math.abs(ang) > 2e-3;
+    const out = [];
+    acc.forEach((b) => {
+      const small = Math.min(b.w, b.h);
+      if (b.kind === "check" && small < 8) {
+        // petak diukur dari dalam: besarkan supaya tanda memenuhi petak seperti asal
+        const d = Math.min(1.5, (8 - small) / 2);
+        b.x -= d;
+        b.y -= d;
+        b.w += 2 * d;
+        b.h += 2 * d;
+      }
+      if (turned) {
+        // teks ditulis dari kiri, jadi ruang panjang dipadankan pada bahagian kirinya
+        const half = b.kind === "text" ? Math.min(b.w / 2, 40) : b.w / 2;
+        const cx = b.x + half - VS.w / 2, cy = b.y + b.h / 2 - VS.h / 2;
+        b.x = VS.w / 2 + cx * cos - cy * sin - half;
+        b.y = VS.h / 2 + cx * sin + cy * cos - b.h / 2;
+        // petak aksara turun atau naik mengikut kecondongan; teks panjang pula diputar mengikut garisan
+        if (b.cells) b.cells = b.cells.map((c) => ({ x: c.x, w: c.w, dy: (c.x + c.w / 2 - b.w / 2) * sin }));
+        if (b.kind === "text") b.ang = ang;
+      }
+      b.x = Math.max(0, b.x);
+      b.y = Math.max(0, b.y);
+      b.w = Math.min(b.w, VS.w - b.x);
+      b.h = Math.min(b.h, VS.h - b.y);
+      if (b.w > 3 && b.h > 3 && !(acro || []).some((a) => overlapMin(a, b) > 0.35)) out.push(b);
+    });
+    out.sort((a, b) => Math.abs(a.y + a.h / 2 - b.y - b.h / 2) > 5 ? a.y + a.h / 2 - b.y - b.h / 2 : a.x - b.x);
+    const list = out.slice(0, CAP).map((b, i) => {
       const lb = b.pre && clean(b.pre) || labelFor(b, runs);
-      return { id: "d" + n + "_" + i, x: +b.x.toFixed(2), y: +b.y.toFixed(2), w: +b.w.toFixed(2), h: +b.h.toFixed(2), kind: b.kind, multi: !!b.multi, n: b.n || 0, cells: b.cells || null, label: lb, src: b.src };
+      return { id: "d" + n + "_" + i, x: +b.x.toFixed(2), y: +b.y.toFixed(2), w: +b.w.toFixed(2), h: +b.h.toFixed(2), kind: b.kind, multi: !!b.multi, n: b.n || 0, cells: b.cells || null, label: lb, src: b.src, ang: b.ang || 0 };
     });
-    return { blanks: out, capped: acc.length > CAP, ms: Date.now() - t0, px: W + "x" + H };
+    return { blanks: list, capped: out.length > CAP, ms: Date.now() - t0, px: W + "x" + H };
   }
   PdfX.detect = { page };
 })();
@@ -21486,7 +22026,7 @@ const inkText = (p) => p < 1 ? p.toFixed(3) : p.toFixed(2);
   const INK = ["#111111", "#1b3b8f", "#c92a2a"];
   const AS = 0.945, LH = 1.2;
   const tickList = () => [["v", "\u2713", t("Tanda semak")], ["x", "\u2717", t("Silang")], ["dot", "\u25CF", t("Bulat penuh")], ["sq", "\u25A0", t("Petak penuh")], ["dash", "\u2014", t("Sengkang")]];
-  const CSS = "\n.fz-ov{position:absolute;left:0;top:0;width:100%;height:100%;--k:1;font-family:".concat(FAM, ";-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;touch-action:none}\n.fz-ov.place{cursor:crosshair}\n.fz-s{position:absolute;box-sizing:border-box;display:flex;align-items:center;color:#111;line-height:1.2;white-space:pre;overflow:hidden;cursor:text;padding:0 calc(var(--k)*2px);margin:0}\n.fz-s.ml{align-items:flex-start;white-space:pre-wrap;padding-top:calc(var(--k)*2px)}\n.fz-s.acro{background:rgba(25,113,194,.14);box-shadow:inset 0 0 0 1px rgba(25,113,194,.65)}\n.fz-s.acro.chg{background:#fff;box-shadow:inset 0 0 0 1px rgba(47,158,68,.85)}\n.fz-s.acro.req{box-shadow:inset 0 0 0 1.5px #e8590c}\n.fz-s.acro.ro{background:rgba(120,120,120,.14);box-shadow:inset 0 0 0 1px rgba(120,120,120,.55);cursor:not-allowed}\n.fz-s.cb{padding:0;justify-content:center;cursor:pointer}\n.fz-s.cb.cover{background:#fff}\n.fz-s.cb svg{width:100%;height:100%;display:block;pointer-events:none}\n.fz-s.det{background:rgba(255,193,7,.2);outline:1.5px dashed rgba(232,89,12,.9);outline-offset:-1px;cursor:text}\n.fz-s.det.chk{cursor:pointer}\n.fz-s.ent{display:block;background:transparent;padding:0;cursor:text}\n.fz-s.ent.cell{background:rgba(255,255,255,.6)}\n.fz-s.ent.tick{cursor:pointer}\n.fz-s.ent.tick svg{width:100%;height:100%;display:block;pointer-events:none}\n.fz-s.ent.sel{outline:1.5px solid var(--brand);outline-offset:1px}\n.fz-s.on{outline:2px solid #e8590c;outline-offset:0;box-shadow:0 0 0 3px rgba(232,89,12,.28)}\n.fz-s.editing{background:transparent!important;box-shadow:none!important;outline:0!important}\n.fz-s.editing>*{visibility:hidden}\n.fz-t{position:absolute;white-space:pre;line-height:1.2;pointer-events:none}\n.fz-ov.off .fz-s.acro:not(.chg):not(.on):not(.cb){background:transparent;box-shadow:none}\n.fz-ov.off .fz-s.det:not(.on){background:transparent;outline:0}\n.fz-ov.nodet .fz-s.det:not(.on){display:none}\n.fz input.fz-ed,.fz textarea.fz-ed{--fx:var(--fs,12px);position:absolute;box-sizing:border-box;margin:0;border:0!important;outline:2px solid #e8590c!important;outline-offset:0!important;background:#fffbea!important;color:#111;font:inherit;line-height:1.2;padding:0 calc(var(--k)*2px);z-index:6;display:none;resize:none;overflow:hidden;min-width:calc(var(--k)*28px);min-height:max(calc(var(--k)*9px),calc(var(--fx)*1.3));border-radius:0!important;-webkit-appearance:none;appearance:none;max-width:none}\n.fz textarea.fz-ed{white-space:pre-wrap;padding-top:calc(var(--k)*1px);font-family:inherit}\n@media (pointer:coarse){.fz input.fz-ed,.fz textarea.fz-ed{--fx:max(16px,var(--fs,16px));font-size:var(--fx)!important}}\n.fz-grip{position:absolute;width:30px;height:30px;margin:-36px 0 0 -6px;border-radius:50%;background:var(--brand);color:var(--brand-ink);display:none;align-items:center;justify-content:center;font-size:16px;cursor:grab;z-index:7;touch-action:none;box-shadow:0 1px 5px rgba(0,0,0,.4)}\n.fz-grip.show{display:flex}\n.fz [aria-pressed=true].vw-tb,.fz [aria-pressed=true].vw-ib{background:var(--brand-soft);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--brand)}\n.fz-cnt{font-size:12.5px;color:var(--muted);white-space:nowrap;padding:0 4px;min-width:42px;text-align:center}\n.fz-ctx{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}\n.fz-ctx .fz-lb{font-size:13px;font-weight:600;max-width:46vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n.fz-ctx .fz-ty{font-size:12px;color:var(--muted)}\n.fz-ls{display:flex;flex-direction:column;gap:6px;margin-top:8px}\n.fz-li{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;text-align:left;width:100%;color:var(--ink);font:inherit}\n.fz-li:focus-visible{border-color:var(--brand)}@media (hover:hover){.fz-li:hover{border-color:var(--brand)}}\n.fz-li .st{flex:0 0 22px;text-align:center;font-size:15px}\n.fz-li .nm{flex:1 1 auto;min-width:0;font-size:14px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n.fz-li .nm small{display:block;font-weight:400;color:var(--muted);font-size:12px;overflow:hidden;text-overflow:ellipsis}\n.fz-li .pg{flex:0 0 auto;font-size:12px;color:var(--muted)}\n.fz-gp{margin:12px 0 2px;font-size:13px;font-weight:700;color:var(--muted)}\n.fz-opt{display:flex;align-items:center;gap:10px;padding:10px 6px;border-bottom:1px solid var(--line);font-size:15px;cursor:pointer}\n.fz-opt input{width:20px;height:20px;flex:0 0 auto}\n.fz-sheet input[type=text],.fz-sheet input[type=search]{width:100%;box-sizing:border-box;min-height:40px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:16px system-ui,sans-serif}\n");
+  const CSS = "\n.fz-ov{position:absolute;left:0;top:0;width:100%;height:100%;--k:1;font-family:".concat(FAM, ";-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;touch-action:none}\n.fz-ov.place{cursor:crosshair}\n.fz-s{position:absolute;box-sizing:border-box;display:flex;align-items:center;color:#111;line-height:1.2;white-space:pre;overflow:hidden;cursor:text;padding:0 calc(var(--k)*2px);margin:0}\n.fz-s.ml{align-items:flex-start;white-space:pre-wrap;padding-top:calc(var(--k)*2px)}\n.fz-s.acro{background:rgba(25,113,194,.14);box-shadow:inset 0 0 0 1px rgba(25,113,194,.65)}\n.fz-s.acro.chg{background:#fff;box-shadow:inset 0 0 0 1px rgba(47,158,68,.85)}\n.fz-s.acro.req{box-shadow:inset 0 0 0 1.5px #e8590c}\n.fz-s.acro.ro{background:rgba(120,120,120,.14);box-shadow:inset 0 0 0 1px rgba(120,120,120,.55);cursor:not-allowed}\n.fz-s.cb{padding:0;justify-content:center;cursor:pointer}\n.fz-s.cb.cover{background:#fff}\n.fz-s.cb svg{width:100%;height:100%;display:block;pointer-events:none}\n.fz-s.det{background:rgba(255,193,7,.2);outline:1.5px dashed rgba(232,89,12,.9);outline-offset:-1px;cursor:text}\n.fz-s.det.chk{cursor:pointer}\n.fz-s.ent{display:block;background:transparent;padding:0;cursor:text}\n.fz-s.ent.cell{background:rgba(255,255,255,.6)}\n.fz-s.ent.tick{cursor:pointer}\n.fz-s.ent.tick svg{width:100%;height:100%;display:block;pointer-events:none}\n.fz-s.ent.sel{outline:1.5px solid var(--brand);outline-offset:1px}\n.fz-s.on{outline:2px solid #e8590c;outline-offset:0;box-shadow:0 0 0 3px rgba(232,89,12,.28)}\n.fz-s.editing{background:transparent!important;box-shadow:none!important;outline:0!important}\n.fz-s.editing>*{visibility:hidden}\n.fz-t{position:absolute;white-space:pre;line-height:1.2;pointer-events:none}\n.fz-s.ln{overflow:visible}\n.fz-s.chk,.fz-s.tick,.fz-s.cb{overflow:visible}\n.fz-s.chk::after,.fz-s.tick::after,.fz-s.cb::after{content:\"\";position:absolute;inset:-6px}\n.fz-ov.off .fz-s.acro:not(.chg):not(.on):not(.cb){background:transparent;box-shadow:none}\n.fz-ov.off .fz-s.det:not(.on){background:transparent;outline:0}\n.fz-ov.nodet .fz-s.det:not(.on){display:none}\n.fz input.fz-ed,.fz textarea.fz-ed{--fx:var(--fs,12px);position:absolute;box-sizing:border-box;margin:0;border:0!important;outline:2px solid #e8590c!important;outline-offset:0!important;background:#fffbea!important;color:#111;font:inherit;line-height:1.2;padding:0 calc(var(--k)*2px);z-index:6;display:none;resize:none;overflow:hidden;min-width:calc(var(--k)*28px);min-height:max(calc(var(--k)*9px),calc(var(--fx)*1.3));border-radius:0!important;-webkit-appearance:none;appearance:none;max-width:none}\n.fz textarea.fz-ed{white-space:pre-wrap;padding-top:calc(var(--k)*1px);font-family:inherit}\n@media (pointer:coarse){.fz input.fz-ed,.fz textarea.fz-ed{--fx:max(16px,var(--fs,16px));font-size:var(--fx)!important}}\n.fz-grip{position:absolute;width:30px;height:30px;margin:-36px 0 0 -6px;border-radius:50%;background:var(--brand);color:var(--brand-ink);display:none;align-items:center;justify-content:center;font-size:16px;cursor:grab;z-index:7;touch-action:none;box-shadow:0 1px 5px rgba(0,0,0,.4)}\n.fz-grip.show{display:flex}\n.fz [aria-pressed=true].vw-tb,.fz [aria-pressed=true].vw-ib{background:var(--brand-soft);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--brand)}\n.fz-cnt{font-size:12.5px;color:var(--muted);white-space:nowrap;padding:0 4px;min-width:42px;text-align:center}\n.fz-ctx{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}\n.fz-ctx .fz-lb{font-size:13px;font-weight:600;max-width:46vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n.fz-ctx .fz-ty{font-size:12px;color:var(--muted)}\n.fz-ls{display:flex;flex-direction:column;gap:6px;margin-top:8px}\n.fz-li{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;text-align:left;width:100%;color:var(--ink);font:inherit}\n.fz-li:focus-visible{border-color:var(--brand)}@media (hover:hover){.fz-li:hover{border-color:var(--brand)}}\n.fz-li .st{flex:0 0 22px;text-align:center;font-size:15px}\n.fz-li .nm{flex:1 1 auto;min-width:0;font-size:14px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n.fz-li .nm small{display:block;font-weight:400;color:var(--muted);font-size:12px;overflow:hidden;text-overflow:ellipsis}\n.fz-li .pg{flex:0 0 auto;font-size:12px;color:var(--muted)}\n.fz-gp{margin:12px 0 2px;font-size:13px;font-weight:700;color:var(--muted)}\n.fz-opt{display:flex;align-items:center;gap:10px;padding:10px 6px;border-bottom:1px solid var(--line);font-size:15px;cursor:pointer}\n.fz-opt input{width:20px;height:20px;flex:0 0 auto}\n.fz-sheet input[type=text],.fz-sheet input[type=search]{width:100%;box-sizing:border-box;min-height:40px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:16px system-ui,sans-serif}\n");
   if (!document.getElementById("fz-css")) {
     const sty = document.createElement("style");
     sty.id = "fz-css";
@@ -21548,7 +22088,7 @@ const inkText = (p) => p < 1 ? p.toFixed(3) : p.toFixed(2);
       const base = e.y + e.h / 2 + 0.345 * size;
       return { size, items: Array.from(raw).slice(0, e.n || 99).map((c, i) => {
         const cl = e.cells[i] || { x: 0, w: 0 };
-        return { s: c, x: e.x + cl.x + cl.w / 2 - mw(c, size) / 2, base };
+        return { s: c, x: e.x + cl.x + cl.w / 2 - mw(c, size) / 2, base: base + (cl.dy || 0) };
       }) };
     }
     let lines = raw.split("\n");
@@ -21568,9 +22108,18 @@ const inkText = (p) => p < 1 ? p.toFixed(3) : p.toFixed(2);
     let first;
     if (e.free) first = e.y + AS * size;
     else if (e.multi) first = e.y + 2 + AS * size;
-    else if (e.src === "line" || e.src === "leader") first = e.y + e.h - 2 - (LH - AS) * size - (L - 1) * LH * size;
+    else if (e.src === "line" || e.src === "leader") first = e.y + e.h - 1 - (L - 1) * LH * size;
     else first = e.y + (e.h - bh) / 2 + AS * size;
-    return { size, items: lines.map((s, i) => ({ s, x: e.x + pad, base: first + i * LH * size })) };
+    const items = lines.map((s, i) => ({ s, x: e.x + pad, base: first + i * LH * size }));
+    if (e.ang) {
+      // imbasan senget: teks mengikut garisan, diukur dari titik kiri yang dipadankan oleh pengesan
+      const ax = e.x + Math.min(e.w / 2, 40), k = Math.tan(e.ang);
+      items.forEach((it) => {
+        it.base += (it.x - ax) * k;
+        it.rot = e.ang;
+      });
+    }
+    return { size, items };
   }
   function reflow(e) {
     if (e.kind === "tick") {
@@ -21701,7 +22250,7 @@ const inkText = (p) => p < 1 ? p.toFixed(3) : p.toFixed(2);
         if (s.b.kind === "check") cls += " chk";
       } else {
         const e = s.e;
-        cls += (e.cid ? " cell" : "") + (e.kind === "tick" ? " tick" : "") + (e.id === curId && !e.cid ? " sel" : "");
+        cls += (e.cid ? " cell" : "") + (e.kind === "tick" ? " tick" : "") + (e.src === "line" || e.src === "leader" || e.ang ? " ln" : "") + (e.id === curId && !e.cid ? " sel" : "");
         if (e.kind === "tick") el.append(tickSvg(e.tick, e.color));
         else {
           const lay = layoutOf(e, measure);
@@ -21711,6 +22260,10 @@ const inkText = (p) => p < 1 ? p.toFixed(3) : p.toFixed(2);
             sp.style.top = kpx(it.base - AS * lay.size - e.y);
             sp.style.fontSize = kpx(lay.size);
             sp.style.color = e.color;
+            if (it.rot) {
+              sp.style.transformOrigin = "0 " + kpx(AS * lay.size);
+              sp.style.transform = "rotate(" + it.rot + "rad)";
+            }
             el.append(sp);
           });
         }
@@ -21905,7 +22458,7 @@ const inkText = (p) => p < 1 ? p.toFixed(3) : p.toFixed(2);
       let e;
       if (b.kind === "check") e = newEnt({ pg: s.pg, x: b.x, y: b.y, w: b.w, h: b.h, kind: "tick", size: Math.min(b.w, b.h), cid: b.id, src: b.src, label: b.label, text: "" });
       else if (b.kind === "comb") e = newEnt({ pg: s.pg, x: b.x, y: b.y, w: b.w, h: b.h, kind: "comb", size: clamp(b.h * 0.62, 8, 14), cid: b.id, src: b.src, label: b.label, n: b.n, cells: b.cells, auto: false });
-      else e = newEnt({ pg: s.pg, x: b.x, y: b.y, w: b.w, h: b.h, kind: "text", size: b.multi ? 11 : b.src === "box" ? clamp(b.h * 0.7, 7, 12) : 11, cid: b.id, src: b.src, label: b.label, multi: !!b.multi, auto: true });
+      else e = newEnt({ pg: s.pg, x: b.x, y: b.y, w: b.w, h: b.h, kind: "text", size: b.multi ? 11 : b.src === "box" ? clamp(b.h * 0.7, 7, 12) : 11, cid: b.id, src: b.src, label: b.label, multi: !!b.multi, auto: true, ang: b.ang || 0 });
       paintPage();
       const ns = byId.get(e.id);
       setCur(e.id, true);
@@ -22446,7 +22999,7 @@ const inkText = (p) => p < 1 ? p.toFixed(3) : p.toFixed(2);
               const lay = layoutOf(e, (s, z) => helv.widthOfTextAtSize(s.replace(/[^\x20-\xff]/g, "?"), z));
               for (const it of lay.items) {
                 if (!it.s) continue;
-                await drawTextAny(doc, pgo, it.s, { x: it.x, y: VS.h - it.base, size: lay.size, font: helv, color: e.color || "#111111" });
+                await drawTextAny(doc, pgo, it.s, { x: it.x, y: VS.h - it.base, size: lay.size, font: helv, color: e.color || "#111111", rotate: it.rot ? -it.rot * 180 / Math.PI : 0 });
               }
             }
             n++;
