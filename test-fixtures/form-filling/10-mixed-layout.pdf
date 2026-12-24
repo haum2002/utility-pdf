@@ -1,0 +1,62 @@
+%PDF-1.4
+%synthetic-fixture
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 999 >>
+stream
+0 0 0 RG
+0.75 w
+BT /F1 18 Tf 1 0 0 1 52 748 Tm (FORM 10 - MIXED LAYOUT) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 705 Tm (Synthetic mixed form; no personal data) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 650 Tm (Name) Tj ET
+0.8 w 100 645 m 285 645 l S
+BT /F1 10 Tf 1 0 0 1 320 650 Tm (Date) Tj ET
+0.8 w 360 645 m 550 645 l S
+BT /F1 10 Tf 1 0 0 1 52 580 Tm (Service) Tj ET
+0.8 w 115 570 16 16 re S
+BT /F1 9 Tf 1 0 0 1 140 580 Tm (A) Tj ET
+0.8 w 185 570 16 16 re S
+BT /F1 9 Tf 1 0 0 1 210 580 Tm (B) Tj ET
+0.8 w 255 570 16 16 re S
+BT /F1 9 Tf 1 0 0 1 280 580 Tm (C) Tj ET
+0.8 w 52 360 m 52 510 l S
+0.8 w 220 360 m 220 510 l S
+0.8 w 390 360 m 390 510 l S
+0.8 w 555 360 m 555 510 l S
+0.8 w 52 510 m 555 510 l S
+0.8 w 52 460 m 555 460 l S
+0.8 w 52 410 m 555 410 l S
+0.8 w 52 360 m 555 360 l S
+BT /F1 9 Tf 1 0 0 1 64 490 Tm (Item) Tj ET
+BT /F1 9 Tf 1 0 0 1 232 490 Tm (Status) Tj ET
+BT /F1 9 Tf 1 0 0 1 402 490 Tm (Note) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 315 Tm (Comments) Tj ET
+0.8 w 52 292 m 555 292 l S
+0.8 w 52 250 m 555 250 l S
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000028 00000 n 
+0000000077 00000 n 
+0000000134 00000 n 
+0000000260 00000 n 
+0000000330 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1380
+%%EOF

@@ -1,0 +1,46 @@
+%PDF-1.4
+%synthetic-fixture
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 560 >>
+stream
+0 0 0 RG
+0.75 w
+BT /F1 18 Tf 1 0 0 1 52 748 Tm (FORM 02 - DOTTED LABELS) Tj ET
+BT /F1 11 Tf 1 0 0 1 52 675 Tm (Full name) Tj ET
+[1.2 3] 0 d 0.8 w 170 673 m 550 673 l S
+[] 0 d BT /F1 11 Tf 1 0 0 1 52 610 Tm (Department) Tj ET
+[1.2 3] 0 d 0.8 w 170 608 m 550 608 l S
+[] 0 d BT /F1 11 Tf 1 0 0 1 52 545 Tm (Project code) Tj ET
+[1.2 3] 0 d 0.8 w 170 543 m 550 543 l S
+[] 0 d BT /F1 11 Tf 1 0 0 1 52 480 Tm (Start date) Tj ET
+[1.2 3] 0 d 0.8 w 170 478 m 550 478 l S
+[] 0 d BT /F1 11 Tf 1 0 0 1 52 415 Tm (Notes) Tj ET
+[1.2 3] 0 d 0.8 w 170 413 m 550 413 l S
+[] 0 d 
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000028 00000 n 
+0000000077 00000 n 
+0000000134 00000 n 
+0000000260 00000 n 
+0000000330 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+941
+%%EOF

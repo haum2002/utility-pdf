@@ -1,0 +1,65 @@
+%PDF-1.4
+%synthetic-fixture
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 943 >>
+stream
+0 0 0 RG
+0.75 w
+BT /F1 18 Tf 1 0 0 1 52 748 Tm (FORM 03 - BOXED ID \(FAKE DATA\)) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 708 Tm (TEST ONLY - SAMPLE NUMBER 000000-00-0000) Tj ET
+BT /F1 11 Tf 1 0 0 1 52 660 Tm (ID number) Tj ET
+0.9 w 130 645 24 34 re S
+0.9 w 157 645 24 34 re S
+0.9 w 184 645 24 34 re S
+0.9 w 211 645 24 34 re S
+0.9 w 238 645 24 34 re S
+0.9 w 265 645 24 34 re S
+0.9 w 292 645 24 34 re S
+0.9 w 319 645 24 34 re S
+0.9 w 346 645 24 34 re S
+0.9 w 373 645 24 34 re S
+0.9 w 400 645 24 34 re S
+0.9 w 427 645 24 34 re S
+BT /F1 11 Tf 1 0 0 1 52 560 Tm (Phone code) Tj ET
+0.9 w 130 545 24 34 re S
+0.9 w 157 545 24 34 re S
+0.9 w 184 545 24 34 re S
+0.9 w 211 545 24 34 re S
+0.9 w 238 545 24 34 re S
+0.9 w 265 545 24 34 re S
+0.9 w 292 545 24 34 re S
+0.9 w 319 545 24 34 re S
+BT /F1 11 Tf 1 0 0 1 52 450 Tm (Postal code) Tj ET
+0.9 w 130 435 24 34 re S
+0.9 w 157 435 24 34 re S
+0.9 w 184 435 24 34 re S
+0.9 w 211 435 24 34 re S
+0.9 w 238 435 24 34 re S
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000028 00000 n 
+0000000077 00000 n 
+0000000134 00000 n 
+0000000260 00000 n 
+0000000330 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1324
+%%EOF

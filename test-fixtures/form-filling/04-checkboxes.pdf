@@ -1,0 +1,49 @@
+%PDF-1.4
+%synthetic-fixture
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 574 >>
+stream
+0 0 0 RG
+0.75 w
+BT /F1 18 Tf 1 0 0 1 52 748 Tm (FORM 04 - CHECK BOXES) Tj ET
+BT /F1 11 Tf 1 0 0 1 52 705 Tm (Choose any items that apply:) Tj ET
+1 w 70 648 18 18 re S
+BT /F1 11 Tf 1 0 0 1 105 651 Tm (Option A) Tj ET
+1 w 70 588 18 18 re S
+BT /F1 11 Tf 1 0 0 1 105 591 Tm (Option B) Tj ET
+1 w 70 528 18 18 re S
+BT /F1 11 Tf 1 0 0 1 105 531 Tm (Option C) Tj ET
+1 w 70 468 18 18 re S
+BT /F1 11 Tf 1 0 0 1 105 471 Tm (Option D) Tj ET
+BT /F1 11 Tf 1 0 0 1 52 380 Tm (Approval) Tj ET
+0.8 w 160 370 18 18 re S
+BT /F1 11 Tf 1 0 0 1 200 380 Tm (Reject) Tj ET
+0.8 w 245 370 18 18 re S
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000028 00000 n 
+0000000077 00000 n 
+0000000134 00000 n 
+0000000260 00000 n 
+0000000330 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+955
+%%EOF

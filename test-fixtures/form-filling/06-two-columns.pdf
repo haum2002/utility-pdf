@@ -1,0 +1,50 @@
+%PDF-1.4
+%synthetic-fixture
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 614 >>
+stream
+0 0 0 RG
+0.75 w
+BT /F1 18 Tf 1 0 0 1 52 748 Tm (FORM 06 - TWO COLUMNS) Tj ET
+BT /F1 12 Tf 1 0 0 1 52 700 Tm (CONTACT) Tj ET
+BT /F1 12 Tf 1 0 0 1 320 700 Tm (DELIVERY) Tj ET
+BT /F1 10 Tf 1 0 0 1 52 659 Tm (Name) Tj ET
+0.8 w 124 650 m 277 650 l S
+BT /F1 10 Tf 1 0 0 1 52 574 Tm (Phone) Tj ET
+0.8 w 124 565 m 277 565 l S
+BT /F1 10 Tf 1 0 0 1 52 489 Tm (Email) Tj ET
+0.8 w 124 480 m 277 480 l S
+BT /F1 10 Tf 1 0 0 1 320 659 Tm (Street) Tj ET
+0.8 w 392 650 m 545 650 l S
+BT /F1 10 Tf 1 0 0 1 320 574 Tm (City) Tj ET
+0.8 w 392 565 m 545 565 l S
+BT /F1 10 Tf 1 0 0 1 320 489 Tm (Postal) Tj ET
+0.8 w 392 480 m 545 480 l S
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000028 00000 n 
+0000000077 00000 n 
+0000000134 00000 n 
+0000000260 00000 n 
+0000000330 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+995
+%%EOF
