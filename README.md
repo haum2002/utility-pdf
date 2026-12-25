@@ -1,6 +1,8 @@
-# Utility PDF
+# SerbaKit
 
-**Status: Beta** — ciri, keserasian dan terjemahan masih boleh berubah. Prerelease terkini: **v3.0-alfa20.0.1** (lihat [CHANGELOG.md](CHANGELOG.md)).
+*(dahulu Utility PDF; nama repository dan alamat laman kekal `utility-pdf`)*
+
+**Status: Beta** — ciri, keserasian dan terjemahan masih boleh berubah. Prerelease terkini: **v3.0-alfa20.0.2** (lihat [CHANGELOG.md](CHANGELOG.md)).
 
 Koleksi **54 alat PDF dan utiliti** dalam satu fail HTML, direka untuk digunakan terus melalui pelayar tanpa pemasangan aplikasi.
 
@@ -8,7 +10,7 @@ Koleksi **54 alat PDF dan utiliti** dalam satu fail HTML, direka untuk digunakan
 
 ## Tentang projek
 
-Utility PDF menghimpunkan alat pemprosesan PDF dan utiliti umum dalam satu aplikasi HTML. Antara muka menyediakan pemilih bahasa; terjemahan dan kandungan mungkin berbeza mengikut versi.
+SerbaKit menghimpunkan alat pemprosesan PDF dan utiliti umum dalam satu aplikasi HTML. Antara muka menyediakan pemilih bahasa; terjemahan dan kandungan mungkin berbeza mengikut versi.
 
 Kumpulan alat merangkumi:
 

@@ -1,5 +1,40 @@
 # Catatan perubahan
 
+## 3.0-alfa20.0.2 (25 Disember 2026)
+
+### Nama dan logo baharu: SerbaKit
+- Nama, logo, ikon tab dan ikon skrin utama baharu. Alamat laman kekal sama, dan data yang disimpan pada peranti (tandatangan, nota, kadar, tema, bahasa) tidak terjejas.
+- Fail release kini bernama `SerbaKit.<versi>.beta.html`.
+
+### Paparan lebih bersih
+- Ayat promosi dan ulangan "tidak dihantar ke mana-mana" dibuang daripada muka depan, pengepala, kaki halaman, kotak pilih fail dan halaman alat.
+- Nota teknikal yang panjang dilipat di bawah "Maklumat lanjut". Amaran penting (contoh: redaksi, tandatangan visual) kekal kelihatan.
+
+### Semua saiz skrin
+- Telefon bertakuk atau berlubang kamera, tegak dan mendatar: pengepala, bar atas editor, helaian pilihan, ruang lukis penuh, paparan besar dan dialog tidak lagi berada di bawah takuk.
+- Telefon sempit (280–340px): butang tema tidak lagi terkeluar skrin.
+- Penukar unit: jadual muat pada skrin kecil dan butang "Salin" tidak lagi patah dua.
+- Isi borang pada komputer: lajur kanan tidak lagi tersembunyi di bawah pengepala semasa digulung.
+
+### Isi borang PDF
+- Huruf besar dalam tajuk (contoh O, D) tidak lagi dikesan sebagai petak semak.
+- Baris tajuk jadual tidak lagi ditawarkan untuk diisi; pasangan garisan tulis dan ruang selepas ":" dikesan lebih tepat.
+
+### Lain-lain
+- Memilih fail baharu kini membuang keputusan lama.
+- Terjemahan Indonesia dibaiki.
+
+**Ujian:** 55 alat dibuka tanpa ralat; tiada kandungan terkeluar skrin pada 280px dan 320px dalam 4 bahasa; emulasi takuk tegak dan mendatar; 42 borang ujian × 3 pusingan: 42/42; isi dan simpan 9/9 borang; 10 borang ujian bebas: 8 tepat, 1 turut menawarkan 4 petak bernombor, 1 (kandungan halaman mengiring) belum disokong.
+
+**Had:** takuk diuji secara emulasi, belum pada telefon sebenar. Editor Tandatangan PDF akan disusun semula dalam versi akan datang.
+
+| Masalah | Pembaikan | Cari dalam index.html |
+|---|---|---|
+| Kandungan di bawah takuk | Jarak selamat (safe area) | `safe-area-inset` |
+| Butang terkeluar pada telefon sempit | Pilihan bahasa mengecil | `.langsel` |
+| Nota terlalu panjang | Dilipat | `function tnote` |
+| Huruf dikesan sebagai petak semak | Ujian bentuk huruf | `letterRuns`, `stem`, `squareOuter` |
+
 ## 3.0-alfa20.0.1 (24 Disember 2026)
 
 ### Isi borang PDF: ruang kosong dikesan dengan jauh lebih tepat

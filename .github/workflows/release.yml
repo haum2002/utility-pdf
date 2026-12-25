@@ -46,6 +46,6 @@ jobs:
           fi
           awk -v tajuk="## $versi " 'index($0, tajuk) == 1 {on=1} on && /^## / && index($0, tajuk) != 1 {exit} on' CHANGELOG.md > nota.md
           test -s nota.md || { echo "Catatan '## $versi' tiada dalam CHANGELOG.md." >&2; exit 1; }
-          fail="Alat.PDF.Luar.Talian.${tag}.beta.html"
+          fail="SerbaKit.${tag}.beta.html"
           cp index.html "$fail"
           gh release create "$tag" "$fail" --target "$GITHUB_SHA" --title "$tag" --notes-file nota.md --prerelease
