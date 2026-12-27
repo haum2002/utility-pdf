@@ -1,5 +1,37 @@
 # Catatan perubahan
 
+## 3.0-alfa20.0.3 (27 Disember 2026)
+
+### Editor yang lebih luas dan mesra
+Untuk Tandatangan PDF, Tambah teks & lakaran, Tera air, Potong halaman dan Isi borang:
+- Alat berada dalam satu baris; yang tidak muat masuk ke "Lagi", jadi tiada label terpotong.
+- Pilihan untuk objek atau mod lukis hanya muncul apabila perlu, dengan butang "✓ Selesai".
+- Butang zum kecil dan terapung (telefon: satu butang muat halaman). Pada skrin mendatar, alat dipindahkan ke bar atas.
+- Mesej ringkas dalam editor muncul di bahagian atas, tidak lagi menutup butang di bawah.
+- Ruang halaman pada telefon: tegak 571px → 623px, mendatar 191px → 305px (diukur pada Tandatangan PDF).
+- Potong halaman: seluruh halaman dan semua pemegang kelihatan walaupun skrin mendatar.
+
+### Serlah teks
+- Serlahan kini melekat pada teks: leret sebaris, ketik satu perkataan, atau tarik kotak merentasi beberapa baris.
+- Warna lebih terang dan teks di bawahnya kekal tajam.
+
+### Dibaiki
+- Leretan mendatar dengan Serlah atau Tutup putih menghasilkan kotak setinggi sifar yang tidak kelihatan.
+- Butang "Isi" untuk bentuk (segi, bulat) tidak berfungsi apabila ditekan.
+
+### Lain-lain
+- `latihan/`: buku nota Colab untuk melatih model buang latar yang baharu (belum digunakan dalam aplikasi).
+
+**Ujian:** 55 alat dibuka tanpa ralat; Tambah teks & lakaran 5 kali berturut-turut (pen, serlah baris, serlah ketik, serlah kotak, bentuk berisi, tutup putih, teks, termasuk halaman berputar); Tandatangan 3 kali; Tera air (teks, jubin, cop, imej) dan Potong (seret, automatik) pada PDF 3 halaman termasuk halaman berputar dan melintang; pengesanan borang 16/16; isi dan simpan borang 8/8.
+
+**Had:** takuk diuji secara emulasi, belum pada telefon sebenar. Potong automatik pada halaman imbasan berlatar kelabu hanya memotong sedikit.
+
+| Masalah | Pembaikan | Cari dalam index.html |
+|---|---|---|
+| Bar alat sesak, label terpotong | Satu baris + "Lagi", bar konteks | `VW.shell`, `S.context` |
+| Halaman kecil pada skrin mendatar | Alat ke bar atas, zum terapung | `.vw-land`, `S.zoomPill` |
+| Serlahan tidak kelihatan | Melekat pada baris teks, saiz minimum | `snapHl`, `minSize` |
+
 ## 3.0-alfa20.0.2 (25 Disember 2026)
 
 ### Nama dan logo baharu: SerbaKit
