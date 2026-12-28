@@ -2,7 +2,7 @@
 
 *(dahulu Utility PDF; nama repository dan alamat laman kekal `utility-pdf`)*
 
-**Status: Beta** — ciri, keserasian dan terjemahan masih boleh berubah. Prerelease terkini: **v3.0-alfa20.0.3** (lihat [CHANGELOG.md](CHANGELOG.md)).
+**Status: Beta** — ciri, keserasian dan terjemahan masih boleh berubah. Prerelease terkini: **v3.0-alfa20.0.4** (lihat [CHANGELOG.md](CHANGELOG.md)).
 
 Koleksi **54 alat PDF dan utiliti** dalam satu fail HTML, direka untuk digunakan terus melalui pelayar tanpa pemasangan aplikasi.
 
@@ -67,7 +67,7 @@ Copyright © 2026 haum2002. Hak cipta terpelihara.
 
 Kecuali jika dinyatakan sebaliknya dalam fail atau notis tertentu, kandungan dan kod dalam repository ini dimiliki oleh pemilik repository. Repository ini tidak memberikan lesen terbuka atau kebenaran untuk menyalin, mengubah suai, mengedarkan semula, menerbitkan semula atau menggunakan kod bagi tujuan lain. Dapatkan kebenaran bertulis daripada pemilik sebelum penggunaan sedemikian. Notis ini tidak mengubah hak yang mungkin diberikan oleh lesen pihak ketiga yang disertakan dalam projek.
 
-Aplikasi ini membenamkan komponen sumber terbuka (pdf.js, pdf-lib, SheetJS, mammoth.js, jsQR, QR Code Generator for JavaScript, lamejs, fon Source Sans 3 dan ikon Lucide). Komponen itu kekal di bawah lesen masing-masing. Senarai lengkap dan teks lesen ada dalam [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md), dan dipaparkan ringkas di bahagian bawah aplikasi (**Kredit dan lesen**).
+Aplikasi ini membenamkan komponen sumber terbuka (pdf.js, pdf-lib, SheetJS, mammoth.js, jsQR, QR Code Generator for JavaScript, lamejs, ONNX Runtime Web, fon Source Sans 3 dan ikon Lucide) serta model buang latar NOVA-Vision milik projek ini. Komponen itu kekal di bawah lesen masing-masing. Senarai lengkap dan teks lesen ada dalam [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md), dan dipaparkan ringkas di bahagian bawah aplikasi (**Kredit dan lesen**).
 
 Jangan buang atau ubah notis hak cipta dan atribusi sedia ada apabila mendapat kebenaran menggunakan atau mengedarkan bahan projek.
 

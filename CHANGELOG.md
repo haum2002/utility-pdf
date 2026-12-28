@@ -1,5 +1,29 @@
 # Catatan perubahan
 
+## 3.0-alfa20.0.4 (28 Disember 2026)
+
+### Buang latar dengan model NOVA-Vision
+- Model AI baharu **NOVA-Vision** (dilatih dari kosong, pemberat 16 keadaan) menggantikan U²-Netp.
+- Lengan, bahu dan objek utama lebih lengkap berbanding sebelum ini.
+- Serpihan terapung, bayang halus dan lubang kecil dibersihkan secara automatik.
+- "Buang halo warna latar pada tepi" kini juga berfungsi untuk mod AI.
+- Penunjuk "Sedang memproses…" dalam kotak "Selepas" semasa AI bekerja.
+- Aplikasi lebih kecil (15.1 MB → 11.9 MB) dan pratonton sedikit lebih laju (purata 2.2 → 1.8 saat pada mesin ujian).
+
+### Lain-lain
+- Kredit dalam aplikasi dan `THIRD-PARTY-NOTICES.md` dikemas kini (NOVA-Vision, ONNX Runtime Web).
+
+**Ujian:** 8 gambar (orang, haiwan, kereta, makanan, pokok) diproses 3 kali dengan hasil yang sama setiap kali; kes pinggiran (PNG lut sinar, kelabu, 96×54, warna rata) 2 kali; mod Dokumen, Warna latar rata, AI tanpa "buang halo" dan Tampal pada sijil 3 kali; berus; 55 alat dibuka tanpa ralat.
+
+**Had:** objek bukan utama (contohnya orang di sebelah kereta) boleh turut dibuang, dan objek kabur di latar depan mungkin tidak dikekalkan; pulihkan dengan "Kemas dengan berus". Gambar tanpa objek (satu warna) menjadi lut sinar sepenuhnya. Pada peranti perlahan (simulasi CPU 4x), pratonton mengambil kira-kira 6–8 saat.
+
+| Masalah | Pembaikan | Cari dalam index.html |
+|---|---|---|
+| Latar tidak bersih, bahagian objek hilang | Model NOVA-Vision, dua larian (asal dan cermin) | `aiMask`, `aiRun` |
+| Serpihan dan lubang kecil | Pembersihan topeng | `cleanMatte` |
+| Tepi masih berwarna latar lama | Anggaran warna depan | `edgeColour`, `aiRemove` |
+| Tiada tanda AI sedang bekerja | Penunjuk dalam kotak Selepas | `pv.busy`, `slow:` |
+
 ## 3.0-alfa20.0.3 (27 Disember 2026)
 
 ### Editor yang lebih luas dan mesra

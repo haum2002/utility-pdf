@@ -1315,6 +1315,10 @@ Public License instead of this License.  But first, please read
 ## ONNX Runtime Web 1.31.1
 MIT License, Copyright (c) Microsoft Corporation. https://github.com/microsoft/onnxruntime
 
-## U²-Net (u2netp)
-Apache License 2.0, Xuebin Qin et al. https://github.com/xuebinqin/U-2-Net
-ONNX file distributed by https://github.com/danielgatis/rembg
+## NOVA-Vision (model buang latar)
+Model milik projek ini, dibina dan dilatih dari kosong oleh pemilik projek (tiada pemberat pralatih pihak lain). Ia menggantikan U²-Netp (Apache-2.0) yang dipakai dalam versi terdahulu.
+
+- Reka bentuk rangkaian: pengekod gaya MobileNetV3-Large dengan penyahkod gaya U-Net, pemberat 16 keadaan.
+- Guru semasa latihan sahaja (tidak dibenamkan dalam aplikasi): [BiRefNet](https://github.com/ZhengPeng7/BiRefNet), Zheng Peng, MIT.
+- Gambar latihan: [Open Images](https://storage.googleapis.com/openimages/web/index.html); gambar disenaraikan di bawah CC BY 2.0, anotasi Google LLC di bawah CC BY 4.0.
+- Kod latihan: [latihan/latih_latar_serbakit.ipynb](latihan/latih_latar_serbakit.ipynb).
