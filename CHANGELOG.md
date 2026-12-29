@@ -1,5 +1,10 @@
 # Catatan perubahan
 
+## 3.0-alfa20.0.6 (29 Disember 2026)
+
+### Model buang latar diganti
+- Model: varian.onnx (input 512×512, 3.3 MB).
+
 ## 3.0-alfa20.0.5 (29 Disember 2026)
 
 ### Buang latar: tepi lebih kemas
