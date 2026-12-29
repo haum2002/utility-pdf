@@ -1,5 +1,28 @@
 # Catatan perubahan
 
+## 3.0-alfa20.0.5 (29 Disember 2026)
+
+### Buang latar: tepi lebih kemas
+- Penapis tepi kini mengikut **warna**, bukan terang dan gelap sahaja: sisa latar di tepi rambut, jari dan lengan berkurang.
+- Apabila objek kecil dalam gambar, ia diproses sekali lagi dalam paparan zum supaya tepinya lebih tajam.
+- Menggerakkan peluncur "longgar ke ketat" jauh lebih pantas (simulasi peranti perlahan: kira-kira 3 saat → 1.2 saat).
+
+### Menukar model sendiri
+- Muat naik fail `.onnx` ke repository dan robot GitHub (workflow **Pasang model**) memasukkannya ke dalam `index.html`, memadam fail itu, menaikkan versi dan menerbitkannya. Aplikasi kekal satu fail.
+- Fail bernama `cuba…onnx` hanya menghasilkan fail ujian; tiada yang diterbitkan.
+- Nota `MODEL BUANG LATAR` dalam `index.html` menunjukkan di mana model berada.
+
+**Ujian:** 8 gambar diproses 3 kali dengan hasil yang sama setiap kali; berbanding rujukan (IS-Net, model yang jauh lebih besar), padanan sama atau lebih baik pada setiap gambar yang ada rujukan (gambar orang: 96.6% → 97.8%); mod Dokumen, Warna latar rata, AI tanpa "buang halo" dan Tampal pada sijil 3 kali; kes pinggiran 2 kali; 55 alat dibuka tanpa ralat.
+
+**Had:** pratonton pertama sedikit lebih lambat pada peranti perlahan (kira-kira 0.5–1.5 saat tambahan). Objek bukan utama masih boleh turut dibuang.
+
+| Masalah | Pembaikan | Cari dalam index.html |
+|---|---|---|
+| Tepi masih berbulu atau kabur | Penapis berpandu berwarna | `guided` |
+| Jari dan lengan kabur pada objek kecil | Larian kedua pada petak objek | `subjectBox`, `zoomRefine` |
+| Peluncur lambat | Pekali penapis disimpan, purata petak dipercepat | `aiGf`, `boxMean` |
+| Tukar model perlu bantuan | Robot memasukkan `.onnx` ke dalam aplikasi | `MODEL BUANG LATAR` |
+
 ## 3.0-alfa20.0.4 (28 Disember 2026)
 
 ### Buang latar dengan model NOVA-Vision
