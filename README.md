@@ -2,7 +2,7 @@
 
 *(dahulu Utility PDF; nama repository dan alamat laman kekal `utility-pdf`)*
 
-**Status: Beta** — ciri, keserasian dan terjemahan masih boleh berubah. Prerelease terkini: **v3.0-alfa20.0.4** (lihat [CHANGELOG.md](CHANGELOG.md)).
+**Status: Beta** — ciri, keserasian dan terjemahan masih boleh berubah. Prerelease terkini: **v3.0-alfa20.0.5** (lihat [CHANGELOG.md](CHANGELOG.md)).
 
 Koleksi **54 alat PDF dan utiliti** dalam satu fail HTML, direka untuk digunakan terus melalui pelayar tanpa pemasangan aplikasi.
 
@@ -38,6 +38,21 @@ Laman web ialah fail `index.html` pada branch `main`. Setiap kali `index.html` d
 Workflow **Semakan laman** berjalan setiap Isnin: ia membuka laman yang diterbitkan dan memastikan fail masih lengkap serta tidak memuat skrip dari luar. Jika semakan gagal, GitHub menghantar e-mel kepada pemilik repository.
 
 Release di GitHub digunakan untuk fail muat turun luar talian. Workflow **Buat release** berjalan sendiri apabila `APP_VERSION` dalam `index.html` berubah: ia membuat tag dan release baharu dengan catatan versi itu daripada CHANGELOG.md, serta melampirkan `index.html`. Release lama tidak ditimpa.
+
+## Menukar model buang latar
+
+Model berada **di dalam** `index.html`, jadi aplikasi kekal satu fail. Dalam kod, cari `MODEL BUANG LATAR`: teks panjang di bawah nota itu ialah fail `.onnx` yang dimampatkan (gzip) dan ditulis sebagai base64.
+
+Untuk menukarnya tanpa menulis kod:
+
+1. Buka [halaman muat naik](https://github.com/haum2002/utility-pdf/upload/main), pilih fail `.onnx` anda, kemudian tekan **Commit changes**.
+2. Robot (workflow **Pasang model**) menyemak model, memasukkannya ke dalam `index.html`, memadam fail `.onnx` itu, menaikkan versi dan menerbitkannya. Lihat tab **Actions**: ✅ berjaya, ❌ ditolak bersama sebabnya (aplikasi tidak berubah).
+
+**Cuba dahulu:** namakan fail bermula dengan `cuba` (contoh `cuba_model.onnx`). Tiada apa-apa diterbitkan; muat turun `SerbaKit-cuba.html` di bahagian **Artifacts** pada larian itu dan buka dalam pelayar.
+
+**Kembali ke model lama:** muat naik semula fail `.onnx` lama.
+
+Syarat: satu fail `.onnx` sahaja setiap kali (maksimum 25 MB melalui laman GitHub), input `[1, 3, N, N]`, output alfa `[1, 1, N, N]`. Kredit dalam aplikasi menyebut NOVA-Vision; jika menggunakan model orang lain, semak lesennya dan kemas kini kredit.
 
 ## Mendapatkan kod sumber
 

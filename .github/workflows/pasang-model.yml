@@ -1,0 +1,197 @@
+name: Pasang model
+
+# Muat naik fail .onnx ke bahagian utama repo (di sebelah index.html). Robot ini:
+#   1. menyemak model,
+#   2. memasukkannya ke dalam index.html,
+#   3. memadam fail .onnx itu (aplikasi kekal satu fail),
+#   4. menaikkan versi, lalu menerbitkan release dan laman.
+# Nama bermula "cuba" (contoh: cuba_model.onnx): hanya membuat fail ujian untuk
+# dimuat turun; tiada apa-apa diterbitkan.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "*.onnx"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: pasang-model
+  cancel-in-progress: false
+
+jobs:
+  pasang:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil kod
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - name: Sediakan Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Semak dan pasang model
+        id: pasang
+        run: |
+          pip install --quiet onnxruntime==1.29.0 numpy
+          python3 - <<'PY'
+          import base64, glob, gzip, os, re, subprocess
+          from datetime import datetime, timedelta, timezone
+
+          TANDA = '<script type="application/octet-stream" id="ai-model">'
+          BULAN = "Januari Februari Mac April Mei Jun Julai Ogos September Oktober November Disember".split()
+
+          class Tolak(Exception):
+              pass
+
+          def baca(f):
+              with open(f, encoding="utf-8", newline="") as h:
+                  return h.read()
+
+          def tulis(f, teks):
+              with open(f, "w", encoding="utf-8", newline="") as h:
+                  h.write(teks)
+
+          def lapor(teks):
+              print(teks)
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as h:
+                  h.write(teks + "\n\n")
+
+          def keluaran(**nilai):
+              with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as h:
+                  h.writelines(f"{k}={v}\n" for k, v in nilai.items())
+
+          def ganti(teks, lama, baharu):
+              if lama not in teks:
+                  raise Tolak(f"Teks {lama} tidak dijumpai dalam index.html.")
+              return teks.replace(lama, baharu, 1)
+
+          def semak(data):
+              """Pastikan aplikasi boleh menggunakan model ini. Pulangkan saiz input N."""
+              import numpy as np
+              import onnxruntime as ort
+              ort.set_default_logger_severity(3)
+              try:
+                  sesi = ort.InferenceSession(data, providers=["CPUExecutionProvider"])
+              except Exception as e:
+                  raise Tolak("Fail ini tidak boleh dibuka sebagai model ONNX satu fail (jika ada fail "
+                              f".onnx.data berasingan, eksport semula sebagai satu fail). {str(e)[:300]}")
+              masuk, keluar = sesi.get_inputs(), sesi.get_outputs()
+              if len(masuk) != 1 or masuk[0].type != "tensor(float)" or len(masuk[0].shape) != 4:
+                  raise Tolak("Model mesti ada SATU input float32 berbentuk [1, 3, N, N].")
+              meta = sesi.get_modelmeta().custom_metadata_map
+              n = masuk[0].shape[2]
+              if not (isinstance(n, int) and n > 0):
+                  n = int(meta.get("saiz") or 512)
+              contoh = np.random.default_rng(0).standard_normal((1, 3, n, n)).astype(np.float32)
+              try:
+                  alfa = sesi.run([keluar[0].name], {masuk[0].name: contoh})[0]
+              except Exception as e:
+                  raise Tolak(f"Model gagal dijalankan pada input 1x3x{n}x{n}. {str(e)[:300]}")
+              if alfa.dtype != np.float32 or alfa.size != n * n or alfa.shape[-2:] != (n, n):
+                  raise Tolak(f"Output pertama mesti alfa float32 [1, 1, {n}, {n}]; "
+                              f"model ini mengeluarkan {alfa.dtype} {list(alfa.shape)}.")
+              return n
+
+          def pasang(nama):
+              if os.path.getsize(nama) > 60_000_000:
+                  raise Tolak("Model melebihi 60 MB; terlalu besar untuk satu fail HTML.")
+              with open(nama, "rb") as h:
+                  data = h.read()
+              n = semak(data)
+              info = f"{nama} (input {n}×{n}, {len(data) / 1e6:.1f} MB)"
+
+              html = baca("index.html")
+              if html.count(TANDA) != 1:
+                  raise Tolak("Blok ai-model tidak dijumpai dalam index.html.")
+              mula = html.index(TANDA) + len(TANDA)
+              tamat = html.index("</script>", mula)
+              sama = gzip.decompress(base64.b64decode(html[mula:tamat])) == data
+              baharu = html[:mula] + base64.b64encode(gzip.compress(data, 9, mtime=0)).decode("ascii") + html[tamat:]
+              versi = re.search(r'const APP_VERSION = "([^"]+)";', html)[1]
+
+              if nama.lower().startswith("cuba"):
+                  tulis(os.path.join(os.environ["RUNNER_TEMP"], "SerbaKit-cuba.html"),
+                        ganti(baharu, f"v{versi}</span>", f"v{versi} · model ujian</span>"))
+                  lapor(f"🧪 Fail ujian sedia: {info}. Muat turun **SerbaKit-cuba.html** di bahagian "
+                        "Artifacts di bawah dan buka dalam pelayar. Tiada apa-apa diterbitkan.")
+                  keluaran(cuba="true", mesej=f"model ujian dibuang ({nama})")
+                  return
+              if sama:
+                  lapor(f"Model ini sudah ada dalam index.html: {info}. Tiada perubahan.")
+                  keluaran(mesej=f"model sama dibuang ({nama})")
+                  return
+
+              tag = subprocess.run(["git", "tag", "-l"], capture_output=True, text=True, check=True).stdout.split()
+              baru = versi
+              while baru == versi or "v" + baru in tag:
+                  m = re.search(r"\d+$", baru)
+                  baru = baru[: m.start()] + str(int(m[0]) + 1) if m else baru + ".1"
+              baharu = ganti(baharu, f'APP_VERSION = "{versi}";', f'APP_VERSION = "{baru}";')
+              baharu = ganti(baharu, f"v{versi}</span>", f"v{baru}</span>")
+
+              kini = datetime.now(timezone(timedelta(hours=8)))  # waktu Malaysia
+              nota = (f"## {baru} ({kini.day} {BULAN[kini.month - 1]} {kini.year})\n\n"
+                      "### Model buang latar diganti\n"
+                      f"- Model: {info}.\n\n")
+              log = baca("CHANGELOG.md")
+              i = log.find("\n## ")
+              tulis("CHANGELOG.md", log[: i + 1] + nota + log[i + 1:])
+              tulis("README.md", baca("README.md").replace(f"**v{versi}**", f"**v{baru}**", 1))
+              tulis("index.html", baharu)
+              lapor(f"✅ Model dipasang: {info}. Versi baharu **{baru}**; laman dikemas kini dalam beberapa minit.")
+              keluaran(versi=baru, mesej=f"{baru}: model buang latar diganti ({nama})")
+
+          fail = sorted(glob.glob("*.onnx"))
+          if not fail:
+              lapor("Tiada fail .onnx; tiada apa-apa dibuat.")
+              raise SystemExit
+          try:
+              if len(fail) > 1:
+                  raise Tolak("Muat naik SATU fail .onnx sahaja setiap kali.")
+              pasang(fail[0])
+          except Tolak as e:
+              sebab = " ".join(str(e).split())
+              lapor(f"❌ Ditolak: {sebab}\n\nAplikasi tidak diubah.")
+              print(f"::error::{sebab}")
+              keluaran(gagal="true", mesej=f"model ditolak dan dibuang ({', '.join(fail)})")
+          for f in fail:
+              os.remove(f)
+          PY
+
+      - name: Simpan fail ujian
+        if: steps.pasang.outputs.cuba == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          path: ${{ runner.temp }}/SerbaKit-cuba.html
+          archive: false
+
+      - name: Simpan perubahan dan terbitkan
+        if: steps.pasang.outputs.mesej != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MESEJ: ${{ steps.pasang.outputs.mesej }}
+          VERSI: ${{ steps.pasang.outputs.versi }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u
+          git commit -q -m "$MESEJ"
+          git pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"
+          # Tolakan daripada robot tidak mencetuskan workflow lain, jadi panggil terus.
+          if [ -n "$VERSI" ] && [ "$GITHUB_REF_NAME" = main ]; then
+            gh workflow run release.yml --ref main
+            gh workflow run pages.yml --ref main
+          fi
+
+      - name: Tandakan gagal jika model ditolak
+        if: steps.pasang.outputs.gagal == 'true'
+        run: exit 1
