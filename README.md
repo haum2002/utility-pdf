@@ -2,7 +2,7 @@
 
 *(dahulu Utility PDF; nama repository dan alamat laman kekal `utility-pdf`)*
 
-**Status: Beta** — ciri, keserasian dan terjemahan masih boleh berubah. Prerelease terkini: **v3.0-alfa20.0.5** (lihat [CHANGELOG.md](CHANGELOG.md)).
+**Status: Beta** — ciri, keserasian dan terjemahan masih boleh berubah. Prerelease terkini: **v3.0-alfa20.0.6** (lihat [CHANGELOG.md](CHANGELOG.md)).
 
 Koleksi **54 alat PDF dan utiliti** dalam satu fail HTML, direka untuk digunakan terus melalui pelayar tanpa pemasangan aplikasi.
 
@@ -53,6 +53,10 @@ Untuk menukarnya tanpa menulis kod:
 **Kembali ke model lama:** muat naik semula fail `.onnx` lama.
 
 Syarat: satu fail `.onnx` sahaja setiap kali (maksimum 25 MB melalui laman GitHub), input `[1, 3, N, N]`, output alfa `[1, 1, N, N]`. Kredit dalam aplikasi menyebut NOVA-Vision; jika menggunakan model orang lain, semak lesennya dan kemas kini kredit.
+
+## Melatih model sendiri
+
+Model buang latar dilatih daripada kosong menggunakan buku nota Google Colab. NOVA-Vision 2 (generasi kedua) berada di [`latihan/latih_nova_vision2.ipynb`](latihan/latih_nova_vision2.ipynb): [buka di Colab](https://colab.research.google.com/github/haum2002/utility-pdf/blob/main/latihan/latih_nova_vision2.ipynb) dan ikut arahan di bahagian atasnya. Aplikasi belum menyokong model generasi kedua; sokongan itu akan datang.
 
 ## Mendapatkan kod sumber
 

@@ -1,5 +1,17 @@
 # Catatan perubahan
 
+## 3.0-alfa20.0.6 (1 Januari 2027)
+
+### Buku latihan NOVA-Vision 2
+- Buku nota Colab baharu [`latihan/latih_nova_vision2.ipynb`](latihan/latih_nova_vision2.ipynb) untuk melatih model buang latar generasi kedua dari kosong di komputer awan Google.
+- Seni bina sendiri dengan pemberat 256 keadaan. Selain memotong objek, model belajar mengenal bayang, pantulan, kaca, kekaburan, bentuk 3D dan jenis benda, serta menerima petunjuk "simpan" dan "buang" daripada pengguna.
+- Model guru terbuka hanya digunakan semasa latihan; ia tidak masuk ke dalam aplikasi.
+- Latihan boleh disambung jika terputus, dan menunjukkan perbandingan dengan model latihan pertama anda jika ada dalam Google Drive.
+
+**Penting:** aplikasi masih menggunakan NOVA-Vision 1. Sokongan untuk model baharu akan datang dalam versi seterusnya.
+
+**Ujian:** semua sel buku nota dijalankan dari mula hingga akhir pada data kecil, termasuk dengan nombor separuh ketepatan seperti di GPU; belum diuji pada GPU sebenar.
+
 ## 3.0-alfa20.0.5 (29 Disember 2026)
 
 ### Buang latar: tepi lebih kemas
