@@ -1,5 +1,16 @@
 # Catatan perubahan
 
+## 3.0-alfa20.0.8 (2 Januari 2027)
+
+### Latihan NOVA-Vision 2 tahan terputus
+- Kemajuan kini disimpan ke Google Drive setiap **10 minit** (sebelum ini 30 minit), bergilir dalam dua fail supaya sesi yang mati semasa menyimpan tidak merosakkan simpanan. Saiz setiap simpanan turun daripada ±90 MB kepada ±22 MB.
+- Latihan yang terhenti kerana ralat turut disimpan. Fail `status_….txt` di Drive menunjukkan keadaan latihan dan boleh dibuka dari telefon.
+- Di akhir, buku nota menunggu semua fail sampai ke Drive sebelum memberitahu bahawa tab boleh ditutup.
+- Langkah yang menghasilkan nombor rosak (NaN) dilangkau tanpa merosakkan model, dan pemuat gambar yang tersangkut dimulakan semula.
+- Latihan yang dimulakan dengan buku nota versi lama boleh disambung dengan versi baharu, dan sebaliknya.
+
+**Ujian:** pada komputer tanpa GPU dengan data kecil: latihan dimatikan secara paksa di tengah jalan lalu disambung seperti pada mesin baharu; simpanan versi lama disambung; ralat, hentian, nombor rosak, kegagalan Drive dan pemuat tersangkut disengajakan. Belum diuji pada Colab sebenar dengan GPU.
+
 ## 3.0-alfa20.0.7 (1 Januari 2027)
 
 ### Sedia untuk NOVA-Vision 2
