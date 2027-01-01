@@ -73,7 +73,7 @@ jobs:
               return teks.replace(lama, baharu, 1)
 
           def semak(data):
-              """Pastikan aplikasi boleh menggunakan model ini. Pulangkan saiz input N."""
+              """Pastikan aplikasi boleh menggunakan model ini. Pulangkan (saiz input N, bilangan saluran)."""
               import numpy as np
               import onnxruntime as ort
               ort.set_default_logger_severity(3)
@@ -84,28 +84,51 @@ jobs:
                               f".onnx.data berasingan, eksport semula sebagai satu fail). {str(e)[:300]}")
               masuk, keluar = sesi.get_inputs(), sesi.get_outputs()
               if len(masuk) != 1 or masuk[0].type != "tensor(float)" or len(masuk[0].shape) != 4:
-                  raise Tolak("Model mesti ada SATU input float32 berbentuk [1, 3, N, N].")
+                  raise Tolak("Model mesti ada SATU input float32 berbentuk [1, 3, N, N] atau [1, 6, N, N].")
               meta = sesi.get_modelmeta().custom_metadata_map
-              n = masuk[0].shape[2]
+              ch, n = masuk[0].shape[1], masuk[0].shape[2]
+              if not (isinstance(ch, int) and ch > 0):
+                  ch = int(meta.get("saluran") or 3)
+              if ch not in (3, 6):
+                  raise Tolak(f"Model mesti menerima 3 saluran (NOVA-Vision) atau 6 (NOVA-Vision 2); model ini {ch}.")
               if not (isinstance(n, int) and n > 0):
                   n = int(meta.get("saiz") or 512)
-              contoh = np.random.default_rng(0).standard_normal((1, 3, n, n)).astype(np.float32)
+
+              # ujian kelakuan: bulatan berwarna di atas latar cerah mesti dipotong dengan betul
+              tiga = lambda k, asal: np.array([float(v) for v in str(meta.get(k) or "").split(",") if v.strip()] or asal, np.float32)
+              purata, sisihan = tiga("purata", [0.485, 0.456, 0.406]), tiga("sisihan", [0.229, 0.224, 0.225])
+              yy, xx = np.mgrid[0:n, 0:n]
+              jarak = (xx - n / 2) ** 2 + (yy - n / 2) ** 2
+              gambar = np.full((n, n, 3), (0.94, 0.94, 0.94), np.float32)
+              gambar[jarak < (n * 0.25) ** 2] = (0.78, 0.16, 0.12)
+              x = ((gambar - purata) / sisihan).transpose(2, 0, 1)[None].astype(np.float32)
+              x = np.concatenate([x, np.zeros((1, ch - 3, n, n), np.float32)], 1)
               try:
-                  alfa = sesi.run([keluar[0].name], {masuk[0].name: contoh})[0]
+                  alfa = sesi.run([keluar[0].name], {masuk[0].name: x})[0]
               except Exception as e:
-                  raise Tolak(f"Model gagal dijalankan pada input 1x3x{n}x{n}. {str(e)[:300]}")
+                  raise Tolak(f"Model gagal dijalankan pada input 1x{ch}x{n}x{n}. {str(e)[:300]}")
               if alfa.dtype != np.float32 or alfa.size != n * n or alfa.shape[-2:] != (n, n):
                   raise Tolak(f"Output pertama mesti alfa float32 [1, 1, {n}, {n}]; "
                               f"model ini mengeluarkan {alfa.dtype} {list(alfa.shape)}.")
-              return n
+              a = alfa.reshape(n, n)
+              if a.min() < -0.01 or a.max() > 1.01:
+                  a = 1 / (1 + np.exp(-a))
+              tengah = float(a[jarak < (n * 0.2) ** 2].mean())
+              k = n // 10
+              sudut = float(np.mean([a[:k, :k].mean(), a[:k, -k:].mean(), a[-k:, :k].mean(), a[-k:, -k:].mean()]))
+              if not (tengah > 0.6 and sudut < 0.4):
+                  raise Tolak(f"Model tidak memotong bentuk mudah dengan betul (tengah {tengah:.2f}, sudut {sudut:.2f}). "
+                              "Kemungkinan belum cukup dilatih atau fail yang salah.")
+              return n, ch
 
           def pasang(nama):
               if os.path.getsize(nama) > 60_000_000:
                   raise Tolak("Model melebihi 60 MB; terlalu besar untuk satu fail HTML.")
               with open(nama, "rb") as h:
                   data = h.read()
-              n = semak(data)
-              info = f"{nama} (input {n}×{n}, {len(data) / 1e6:.1f} MB)"
+              n, ch = semak(data)
+              jenis = "NOVA-Vision 2" if ch == 6 else "NOVA-Vision"
+              info = f"{nama} ({jenis}, input {n}×{n}, {len(data) / 1e6:.1f} MB)"
 
               html = baca("index.html")
               if html.count(TANDA) != 1:

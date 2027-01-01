@@ -1318,7 +1318,16 @@ MIT License, Copyright (c) Microsoft Corporation. https://github.com/microsoft/o
 ## NOVA-Vision (model buang latar)
 Model milik projek ini, dibina dan dilatih dari kosong oleh pemilik projek (tiada pemberat pralatih pihak lain). Ia menggantikan U²-Netp (Apache-2.0) yang dipakai dalam versi terdahulu.
 
+Generasi pertama (dibenamkan dalam versi ini):
+
 - Reka bentuk rangkaian: pengekod gaya MobileNetV3-Large dengan penyahkod gaya U-Net, pemberat 16 keadaan.
 - Guru semasa latihan sahaja (tidak dibenamkan dalam aplikasi): [BiRefNet](https://github.com/ZhengPeng7/BiRefNet), Zheng Peng, MIT.
 - Gambar latihan: [Open Images](https://storage.googleapis.com/openimages/web/index.html); gambar disenaraikan di bawah CC BY 2.0, anotasi Google LLC di bawah CC BY 4.0.
 - Kod latihan: [latihan/latih_latar_serbakit.ipynb](latihan/latih_latar_serbakit.ipynb).
+
+Generasi kedua, NOVA-Vision 2 (dipasang apabila latihan siap):
+
+- Reka bentuk rangkaian sendiri: input 6 saluran (gambar, petunjuk simpan, petunjuk buang, topeng awal), pemberat 256 keadaan.
+- Guru semasa latihan sahaja (tidak dibenamkan dalam aplikasi): [BiRefNet](https://github.com/ZhengPeng7/BiRefNet) (Zheng Peng, MIT) dan [Depth Anything V2 Small](https://github.com/DepthAnything/Depth-Anything-V2) (Lihe Yang et al., Apache-2.0).
+- Gambar latihan: Open Images (seperti di atas), serta dokumen, cop, tandatangan, logo dan sijil yang dijana sendiri.
+- Kod latihan: [latihan/latih_nova_vision2.ipynb](latihan/latih_nova_vision2.ipynb).

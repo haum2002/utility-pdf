@@ -1,5 +1,17 @@
 # Catatan perubahan
 
+## 3.0-alfa20.0.7 (1 Januari 2027)
+
+### Sedia untuk NOVA-Vision 2
+- Aplikasi kini menerima model buang latar generasi kedua (6 saluran). Model yang sedia ada kekal berfungsi sama seperti sebelum ini.
+- Dengan model baharu, **Kemas dengan berus** mendapat butang **Ketik: simpan** dan **Ketik: buang**: ketik sekali pada benda, potongan dikira semula. **Buat asal** dan **Batal** turut berfungsi.
+- Model baharu juga membetulkan warna latar yang melekat di tepi, dan memproses objek kecil sekali lagi dalam paparan zum.
+- Robot **Pasang model** menerima model 6 saluran dan menolak model yang tidak dapat memotong bentuk mudah.
+
+**Penting:** model yang dibenamkan masih NOVA-Vision 1 sehingga model generasi kedua siap dilatih.
+
+**Ujian:** hasil model sedia ada sama tepat dengan 3.0-alfa20.0.6 pada 8 gambar dan editor berus; laluan model baharu diuji dengan model ujian yang mudah (petunjuk, buat asal, batal, dokumen, telefon) tanpa ralat, dan rangkaian sebenar (belum dilatih) dijalankan dalam aplikasi. Kualiti model sebenar akan disemak selepas latihan siap.
+
 ## 3.0-alfa20.0.6 (1 Januari 2027)
 
 ### Buku latihan NOVA-Vision 2
