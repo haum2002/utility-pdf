@@ -1,5 +1,10 @@
 # Catatan perubahan
 
+## 3.0-alfa20.0.9 (2 Januari 2027)
+
+### Model buang latar diganti
+- Model: nova_vision2_v2a_penuh_k256.onnx (NOVA-Vision 2, input 512×512, 11.3 MB).
+
 ## 3.0-alfa20.0.8 (2 Januari 2027)
 
 ### Latihan NOVA-Vision 2 tahan terputus
